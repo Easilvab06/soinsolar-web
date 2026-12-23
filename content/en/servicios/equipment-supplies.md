@@ -6,6 +6,7 @@ traduccion: suministros-de-equipos
 resumen: Equipos de la más alta tecnología
 icono: /media/inicio/iconos-beneficios/ic-suministros-de-equipos.png
 seo_titulo: Equipment Supplies
+imagen: /media/servicios-imagenes/2026/suministros-de-equipos.jpg
 ---
 
 ## Learn about the benefits of our supplies

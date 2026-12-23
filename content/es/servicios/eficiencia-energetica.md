@@ -5,7 +5,7 @@ url: /eficiencia-energetica
 traduccion: energy-efficiency
 resumen: Optimizamos el consumo energético de tu hogar o empresa.
 icono: /media/inicio/iconos-beneficios/ic-eficiencia-energetica.png
-imagen: /media/servicios-imagenes/galeria-eficiencia-energetica/close-up-blurry-hands-lightbulb.jpg
+imagen: /media/servicios-imagenes/2026/eficiencia-energetica.jpg
 seo_titulo: Eficiencia Energética
 ---
 

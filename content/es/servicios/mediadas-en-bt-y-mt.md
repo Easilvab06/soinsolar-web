@@ -3,7 +3,7 @@ titulo: Mediadas en BT y MT
 slug: mediadas-en-bt-y-mt
 url: /instalaciones-electricas/mediadas-en-bt-y-mt
 traduccion: measurements-in-bt-and-mt
-imagen: /media/servicios-imagenes/instalaciones-electricas/20240807-101008.jpg
+imagen: /media/servicios-imagenes/2026/mediadas-en-bt-y-mt.jpg
 seo_titulo: Mediadas en BT y MT
 seo_descripcion: Mediadas en BT y MT
 padre: instalaciones-electricas

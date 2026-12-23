@@ -5,7 +5,7 @@ url: /movilidad-electrica
 traduccion: electric-mobility
 resumen: Instalación de cargador profesional
 icono: /media/inicio/iconos-beneficios/ic-movilidad-electrica.png
-imagen: /media/servicios-imagenes/movilidad-electrica.jpg
+imagen: /media/servicios-imagenes/2026/movilidad-electrica.jpg
 galeria:
   - /media/servicios-imagenes/movilidad-electrica/whatsapp-image-2023-12-18-at-132811-1.jpeg
   - /media/servicios-imagenes/movilidad-electrica/whatsapp-image-2023-12-18-at-132747.jpeg

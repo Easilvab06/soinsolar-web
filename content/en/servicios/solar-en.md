@@ -3,7 +3,7 @@ titulo: Solar energy
 slug: solar-en
 url: /en/services/solar-en
 traduccion: solar
-imagen: /media/paginas/nuestros-sistemas/inyeccion-red.jpg
+imagen: /media/servicios-imagenes/2026/solar.jpg
 seo_titulo: Solar energy
 seo_descripcion: Quote your energy generation project quickly and easily. energy and discover the benefits we have for you
 padre: en/services

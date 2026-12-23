@@ -30,7 +30,7 @@ const proyectos = z.object({
   co2_toneladas: positivo,
 })
 const noticias = z.object({ ...base, orden: z.number().optional(), fecha: z.string().optional(), tema: z.string().optional() })
-const servicios = z.object({ ...base, resumen: z.string().optional(), icono: z.string().optional(), padre: z.string().optional(), orden: z.number().optional() })
+const servicios = z.object({ ...base, resumen: z.string().optional(), icono: z.string().optional(), padre: z.string().optional(), credito: z.object({ autor: z.string(), licencia: z.string(), url: z.string() }).optional(), orden: z.number().optional() })
 const paginas = z.object(base)
 
 const pagina = (idioma: string, carpeta: string, schema: any) =>

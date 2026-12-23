@@ -3,7 +3,7 @@ titulo: Batteries
 slug: batteries
 url: /en/equipment-supplies/batteries
 traduccion: baterias
-imagen: /media/servicios-imagenes/baterias/baterias-solares-y-eficiencia.jpg
+imagen: /media/servicios-imagenes/2026/baterias.jpg
 seo_titulo: Batteries
 padre: en/equipment-supplies
 ---

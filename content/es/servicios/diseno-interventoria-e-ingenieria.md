@@ -5,7 +5,7 @@ url: /diseno-interventoria-e-ingenieria
 traduccion: design-audit-and-engineering
 resumen: Soluciones que garantizan el rendimiento de las instalaciones
 icono: /media/inicio/iconos-beneficios/ic-servicio-diseno.png
-imagen: /media/servicios-imagenes/diseno-interventoria-e-ingenieria/cerca-planos-casa.jpg
+imagen: /media/servicios-imagenes/2026/diseno-interventoria-e-ingenieria.jpg
 seo_titulo: Diseño, Interventoría e Ingeniería
 seo_descripcion: Diseño, Interventoría e Ingeniería
 ---

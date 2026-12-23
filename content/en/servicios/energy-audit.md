@@ -3,7 +3,7 @@ titulo: Energy audit
 slug: energy-audit
 url: /en/energy-efficiency/energy-audit
 traduccion: auditoria-energetica
-imagen: /media/servicios-imagenes/galeria-eficiencia-energetica/women-working-renewable-energy-project.jpg
+imagen: /media/servicios-imagenes/2026/auditoria-energetica.jpg
 seo_titulo: Energy audit
 padre: en/energy-efficiency
 ---

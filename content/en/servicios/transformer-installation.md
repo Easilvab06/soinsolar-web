@@ -3,10 +3,14 @@ titulo: Transformer installation
 slug: transformer-installation
 url: /en/electrical-installations/transformer-installation
 traduccion: instalacion-de-transformadores
-imagen: /media/servicios-imagenes/instalaciones-electricas/800-imagen.jpg
+imagen: /media/servicios-imagenes/2026/instalacion-de-transformadores.jpg
 seo_titulo: Transformer installation
 seo_descripcion: power transformers
 padre: en/electrical-installations
+credito:
+  autor: "ZngZng"
+  licencia: CC BY-SA 4.0
+  url: "https://commons.wikimedia.org/wiki/File:Pole_transformer_2.jpg"
 ---
 
 We offer a professional transformer installation service throughout the national territory, adapting to the needs of private and public facilities. Our team of experts ensures a safe and efficient installation, guaranteeing the proper functioning and optimal distribution of electrical energy in each project.

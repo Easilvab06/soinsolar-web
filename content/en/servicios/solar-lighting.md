@@ -3,7 +3,7 @@ titulo: Solar lighting
 slug: solar-lighting
 url: /en/services/solar-lighting
 traduccion: iluminacion
-imagen: /media/servicios-imagenes/iluminacion-solar/whatsapp-image-2022-03-25-at-72724-am.jpeg
+imagen: /media/servicios-imagenes/2026/iluminacion.jpg
 seo_titulo: Solar lighting
 seo_descripcion: Solar lighting
 padre: en/services

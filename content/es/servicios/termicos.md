@@ -3,7 +3,7 @@ titulo: Térmicos
 slug: termicos
 url: /servicios/termicos
 traduccion: thermal
-imagen: /media/servicios-imagenes/termicos/calentador-solar-1240x720.jpg
+imagen: /media/servicios-imagenes/2026/termicos.jpg
 seo_titulo: Térmicos
 seo_descripcion: Un calentador solar de agua (CSA) es un sistema que utiliza exclusivamente la energía solar para calentar el agua, sin necesidad de gas o electricidad.
 padre: servicios

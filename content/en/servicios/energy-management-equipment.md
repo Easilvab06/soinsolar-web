@@ -3,7 +3,7 @@ titulo: Energy management equipment
 slug: energy-management-equipment
 url: /en/energy-efficiency/energy-management-equipment
 traduccion: equipos-para-gestion-de-energia
-imagen: /media/servicios-imagenes/galeria-eficiencia-energetica/workers-control-room.jpg
+imagen: /media/servicios-imagenes/2026/equipos-para-gestion-de-energia.jpg
 seo_titulo: Energy management equipment
 padre: en/energy-efficiency
 ---

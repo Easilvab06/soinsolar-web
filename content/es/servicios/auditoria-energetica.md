@@ -3,7 +3,7 @@ titulo: Auditoria energética
 slug: auditoria-energetica
 url: /eficiencia-energetica/auditoria-energetica
 traduccion: energy-audit
-imagen: /media/servicios-imagenes/galeria-eficiencia-energetica/women-working-renewable-energy-project.jpg
+imagen: /media/servicios-imagenes/2026/auditoria-energetica.jpg
 seo_titulo: Auditoria energética
 padre: eficiencia-energetica
 ---

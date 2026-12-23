@@ -3,7 +3,7 @@ titulo: Estudio de calidad energética
 slug: estudio-de-calidad-energetica
 url: /eficiencia-energetica/estudio-de-calidad-energetica
 traduccion: energy-quality-study
-imagen: /media/servicios-imagenes/galeria-eficiencia-energetica/analisis-calidad-energia-blog.png
+imagen: /media/servicios-imagenes/2026/estudio-de-calidad-energetica.jpg
 seo_titulo: Estudio de calidad energética
 padre: eficiencia-energetica
 ---

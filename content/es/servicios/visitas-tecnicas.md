@@ -5,7 +5,7 @@ url: /visitas-tecnicas
 traduccion: technical-visits
 resumen: Realizamos inspecciones de instalaciones eléctricas.
 icono: /media/inicio/iconos-beneficios/ic-visitas-tecnicas.png
-imagen: /media/servicios-imagenes/visitas-tecnicas/low-angle-engineers-hand-shake-1.jpg
+imagen: /media/servicios-imagenes/2026/visitas-tecnicas.jpg
 seo_titulo: Visitas Técnicas
 ---
 

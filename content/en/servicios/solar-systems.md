@@ -3,7 +3,7 @@ titulo: Solar systems
 slug: solar-systems
 url: /en/maintenance/solar-systems
 traduccion: sistemas-solares
-imagen: /media/servicios-imagenes/mantenimiento/423535ff-3f9a-4d14-a399-3144d7fa57f5-png.png
+imagen: /media/servicios-imagenes/mantenimiento/solarcleano-f1/frente.jpg
 seo_titulo: Solar systems
 seo_descripcion: Solar systems
 padre: en/maintenance

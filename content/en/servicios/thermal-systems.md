@@ -3,7 +3,7 @@ titulo: Thermal systems
 slug: thermal-systems
 url: /en/maintenance/thermal-systems
 traduccion: sistemas-termicos
-imagen: /media/servicios-imagenes/mantenimiento/20150315-104040.jpg
+imagen: /media/servicios-imagenes/2026/sistemas-termicos.jpg
 seo_titulo: Thermal systems
 seo_descripcion: Thermal systems
 padre: en/maintenance

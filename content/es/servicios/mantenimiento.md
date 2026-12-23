@@ -5,7 +5,7 @@ url: /mantenimiento
 traduccion: maintenance
 resumen: Aseguramos el óptimo funcionamiento de sus sistemas
 icono: /media/inicio/iconos-beneficios/ic-mantenimiento.png
-imagen: /media/servicios-imagenes/mantenimiento/423535ff-3f9a-4d14-a399-3144d7fa57f5-png.png
+imagen: /media/servicios-imagenes/mantenimiento/solarcleano-f1/detalle.jpg
 galeria:
   - /media/servicios-imagenes/mantenimiento/a56a26cf-ec82-4b89-bc0a-4994f2fb1ae6-png.png
   - /media/servicios-imagenes/mantenimiento/imagen-de-whatsapp-2024-08-14-a-las-184546-ed2fb4f1.jpg

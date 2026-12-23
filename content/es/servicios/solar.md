@@ -3,7 +3,7 @@ titulo: Energía Solar
 slug: solar
 url: /servicios/solar
 traduccion: solar-en
-imagen: /media/paginas/nuestros-sistemas/inyeccion-red.jpg
+imagen: /media/servicios-imagenes/2026/solar.jpg
 seo_titulo: Energía Solar
 seo_descripcion: Cotiza de manera rápida y sencilla tu proyecto de generación de energía y descubre los beneficios que tenemos para ti
 padre: servicios

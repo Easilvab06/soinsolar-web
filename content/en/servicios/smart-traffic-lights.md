@@ -3,7 +3,7 @@ titulo: Smart traffic lights
 slug: smart-traffic-lights
 url: /en/renewable-inventions/smart-traffic-lights
 traduccion: semaforos-inteligentes
-imagen: /media/servicios-imagenes/estaciones-de-carga/img-0023.jpg
+imagen: /media/servicios-imagenes/2026/semaforos-inteligentes.jpg
 seo_titulo: Smart traffic lights
 seo_descripcion: Smart traffic lights
 padre: en/renewable-inventions

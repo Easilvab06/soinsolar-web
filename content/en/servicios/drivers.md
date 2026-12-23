@@ -3,7 +3,7 @@ titulo: Drivers
 slug: drivers
 url: /en/equipment-supplies/drivers
 traduccion: controladores
-imagen: /media/servicios-imagenes/controladores/controlador-carga-solar-regula-v.png
+imagen: /media/servicios-imagenes/2026/controladores.jpg
 seo_titulo: Drivers
 padre: en/equipment-supplies
 ---

@@ -3,7 +3,7 @@ titulo: Estudios estructurales
 slug: estudios-estructurales
 url: /diseno-interventoria-e-ingenieria/estudios-estructurales
 traduccion: structural-studies
-imagen: /media/servicios-imagenes/diseno-interventoria-e-ingenieria/captura-de-pantalla-2024-12-17-121756.png
+imagen: /media/servicios-imagenes/2026/estudios-estructurales.jpg
 seo_titulo: Estudios estructurales
 seo_descripcion: Estudios estructurales
 padre: diseno-interventoria-e-ingenieria

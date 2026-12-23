@@ -3,7 +3,7 @@ titulo: Thermal
 slug: thermal
 url: /en/services/thermal
 traduccion: termicos
-imagen: /media/servicios-imagenes/termicos/calentador-solar-1240x720.jpg
+imagen: /media/servicios-imagenes/2026/termicos.jpg
 seo_titulo: Thermal
 seo_descripcion: A solar water heater (SWC) is a system that uses solar energy exclusively to heat water, without the need for gas or electricity.
 padre: en/services

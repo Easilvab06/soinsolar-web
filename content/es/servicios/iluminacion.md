@@ -3,7 +3,7 @@ titulo: Iluminación Solar
 slug: iluminacion
 url: /servicios/iluminacion
 traduccion: solar-lighting
-imagen: /media/servicios-imagenes/iluminacion-solar/whatsapp-image-2022-03-25-at-72724-am.jpeg
+imagen: /media/servicios-imagenes/2026/iluminacion.jpg
 seo_titulo: Iluminación Solar
 seo_descripcion: Lámparas de iluminación solar
 padre: servicios

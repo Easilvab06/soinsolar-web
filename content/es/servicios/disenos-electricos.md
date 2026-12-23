@@ -3,7 +3,7 @@ titulo: Diseños eléctricos
 slug: disenos-electricos
 url: /diseno-interventoria-e-ingenieria/disenos-electricos
 traduccion: electrical-designs
-imagen: /media/servicios-imagenes/diseno-interventoria-e-ingenieria/cerca-planos-casa.jpg
+imagen: /media/servicios-imagenes/2026/disenos-electricos.jpg
 seo_titulo: Diseños eléctricos
 seo_descripcion: Diseños eléctricos
 padre: diseno-interventoria-e-ingenieria

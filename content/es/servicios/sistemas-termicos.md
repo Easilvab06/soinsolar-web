@@ -3,7 +3,7 @@ titulo: Sistemas térmicos
 slug: sistemas-termicos
 url: /mantenimiento/sistemas-termicos
 traduccion: thermal-systems
-imagen: /media/servicios-imagenes/mantenimiento/20150315-104040.jpg
+imagen: /media/servicios-imagenes/2026/sistemas-termicos.jpg
 seo_titulo: Sistemas térmicos
 seo_descripcion: Sistemas térmicos
 padre: mantenimiento

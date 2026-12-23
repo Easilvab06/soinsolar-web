@@ -3,7 +3,7 @@ titulo: Instalaciones eléctrica
 slug: instalaciones-electrica-mantenimiento
 url: /mantenimiento/instalaciones-electrica-mantenimiento
 traduccion: electrical-installations-mantenimiento
-imagen: /media/servicios-imagenes/mantenimiento/whatsapp-image-2024-04-17-at-53851-pm-3.jpeg
+imagen: /media/servicios-imagenes/2026/instalaciones-electrica-mantenimiento.jpg
 seo_titulo: Instalaciones eléctrica
 seo_descripcion: Instalaciones eléctrica
 padre: mantenimiento

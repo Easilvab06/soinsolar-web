@@ -3,7 +3,7 @@ titulo: Structural studies
 slug: structural-studies
 url: /en/design-audit-and-engineering/structural-studies
 traduccion: estudios-estructurales
-imagen: /media/servicios-imagenes/diseno-interventoria-e-ingenieria/captura-de-pantalla-2024-12-17-121756.png
+imagen: /media/servicios-imagenes/2026/estudios-estructurales.jpg
 seo_titulo: Structural studies
 seo_descripcion: Structural studies
 padre: en/design-audit-and-engineering

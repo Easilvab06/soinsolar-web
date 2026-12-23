@@ -5,7 +5,7 @@ url: /en/electrical-installations
 traduccion: instalaciones-electricas
 resumen: Realizamos diseños y análisis de instalaciones eléctricas.
 icono: /media/inicio/iconos-beneficios/ic-instalaciones-electricas.png
-imagen: /media/servicios-imagenes/instalaciones-electricas/male-electrician-works-switchboard-with-electrical-connecting-cable.jpg
+imagen: /media/servicios-imagenes/2026/instalaciones-electricas.jpg
 seo_titulo: Electrical installations
 ---
 

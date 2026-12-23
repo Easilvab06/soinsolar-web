@@ -3,7 +3,7 @@ titulo: Substations
 slug: substations
 url: /en/electrical-installations/substations
 traduccion: subestaciones
-imagen: /media/servicios-imagenes/instalaciones-electricas/leonardo-phoenix-09-a-highly-detailed-photorealistic-image-of-3.jpg
+imagen: /media/servicios-imagenes/2026/subestaciones.jpg
 seo_titulo: Substations
 seo_descripcion: Substations
 padre: en/electrical-installations

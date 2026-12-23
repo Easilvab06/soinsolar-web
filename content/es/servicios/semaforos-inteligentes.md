@@ -3,7 +3,7 @@ titulo: Semáforos inteligentes
 slug: semaforos-inteligentes
 url: /invenciones-renovables/semaforos-inteligentes
 traduccion: smart-traffic-lights
-imagen: /media/servicios-imagenes/estaciones-de-carga/img-0023.jpg
+imagen: /media/servicios-imagenes/2026/semaforos-inteligentes.jpg
 seo_titulo: Semáforos inteligentes
 seo_descripcion: Semáforos inteligentes
 padre: invenciones-renovables

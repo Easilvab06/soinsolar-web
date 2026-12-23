@@ -3,7 +3,7 @@ titulo: Internal
 slug: internal
 url: /en/electrical-installations/internal
 traduccion: internas
-imagen: /media/servicios-imagenes/instalaciones-electricas/leonardo-phoenix-09-create-a-highly-realistic-image-of-several-2.jpg
+imagen: /media/servicios-imagenes/2026/internas.jpg
 seo_titulo: Internal
 seo_descripcion: Internal installations
 padre: en/electrical-installations

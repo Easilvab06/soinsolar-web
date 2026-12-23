@@ -3,7 +3,7 @@ titulo: Wind systems
 slug: wind-systems
 url: /en/maintenance/wind-systems
 traduccion: sistemas-eolicos
-imagen: /media/servicios-imagenes/mantenimiento/leonardo-phoenix-create-a-highly-realistic-image-of-a-maintena-3.jpg
+imagen: /media/servicios-imagenes/2026/sistemas-eolicos.jpg
 seo_titulo: Wind systems
 seo_descripcion: Wind systems
 padre: en/maintenance

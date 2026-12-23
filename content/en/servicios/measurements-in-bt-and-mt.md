@@ -3,7 +3,7 @@ titulo: Measurements in BT and MT
 slug: measurements-in-bt-and-mt
 url: /en/electrical-installations/measurements-in-bt-and-mt
 traduccion: mediadas-en-bt-y-mt
-imagen: /media/servicios-imagenes/instalaciones-electricas/20240807-101008.jpg
+imagen: /media/servicios-imagenes/2026/mediadas-en-bt-y-mt.jpg
 seo_titulo: Measurements in BT and MT
 seo_descripcion: Measurements in BT and MT
 padre: en/electrical-installations

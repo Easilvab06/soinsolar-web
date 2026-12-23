@@ -3,7 +3,7 @@ titulo: Design of metal structures
 slug: design-of-metal-structures
 url: /en/design-audit-and-engineering/design-of-metal-structures
 traduccion: diseno-de-estructuras-metalicas
-imagen: /media/servicios-imagenes/diseno-interventoria-e-ingenieria/alfonso-png-3.png
+imagen: /media/servicios-imagenes/2026/diseno-de-estructuras-metalicas.jpg
 seo_titulo: Design of metal structures
 seo_descripcion: Design of metal structures
 padre: en/design-audit-and-engineering

@@ -3,7 +3,7 @@ titulo: Eólicos
 slug: eolicos
 url: /servicios/eolicos
 traduccion: wind
-imagen: /media/paginas/nuestros-sistemas/eolicos.jpg
+imagen: /media/servicios-imagenes/2026/eolicos.jpg
 seo_titulo: Eólicos
 seo_descripcion: Los sistemas eólicos son instalaciones diseñadas para aprovechar la energía del viento y convertirla en electricidad.
 padre: servicios

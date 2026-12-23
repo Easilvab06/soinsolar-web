@@ -3,7 +3,7 @@ titulo: Wind
 slug: wind
 url: /en/services/wind
 traduccion: eolicos
-imagen: /media/paginas/nuestros-sistemas/eolicos.jpg
+imagen: /media/servicios-imagenes/2026/eolicos.jpg
 seo_titulo: Wind
 seo_descripcion: Wind
 padre: en/services

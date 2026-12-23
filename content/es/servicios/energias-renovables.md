@@ -5,7 +5,7 @@ url: /energias-renovables
 traduccion: renewable-energy
 resumen: Save energy sustainably
 icono: /media/inicio/iconos-beneficios/ic-instalaciones-renovables.png
-imagen: /media/inicio/proyecto-3.jpg
+imagen: /media/servicios-imagenes/2026/energias-renovables.jpg
 seo_titulo: Energías Renovables
 ---
 

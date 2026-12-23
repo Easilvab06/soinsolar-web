@@ -3,7 +3,7 @@ titulo: Investors
 slug: investors
 url: /en/equipment-supplies/investors
 traduccion: inversores
-imagen: /media/servicios-imagenes/inversores/inversores.png
+imagen: /media/servicios-imagenes/2026/inversores.jpg
 seo_titulo: Investors
 padre: en/equipment-supplies
 ---

@@ -68,7 +68,8 @@
   "servicios": {
     "titulo": "Qué hacemos por ti",
     "incluye": "También en este servicio",
-    "otros": "Otros servicios"
+    "otros": "Otros servicios",
+    "fotoPortada": "Foto de portada:"
   },
   "beneficios": {
     "titulo": "Por qué vale la pena",
@@ -264,5 +265,33 @@
     "titulo": "Dónde están nuestros proyectos",
     "bajada": "Toca un departamento para ver los que hemos publicado.",
     "nota": "{n} de los {total} proyectos publicados indican su departamento. Solo esos aparecen en el mapa."
+  },
+  "robot": {
+    "titulo": "Limpieza con el robot SolarCleano F1",
+    "foto": "Robot SolarCleano F1 limpiando paneles solares",
+    "bajada": "El polvo le quita producción a tus paneles. El F1 los cepilla en seco o con agua, y un solo operador lo maneja a distancia.",
+    "velocidad": "40 m/min",
+    "velocidadT": "de velocidad máxima",
+    "jornada": "≈ 2 MW",
+    "jornadaT": "por día, con un robot y un operador",
+    "salto": "70 cm",
+    "saltoT": "de separación entre paneles, sin bajarse",
+    "control": "Se maneja a distancia",
+    "controlT": "El control alcanza 200 m. La cámara muestra lo que el robot tiene delante y los sensores lo detienen antes del borde.",
+    "cepillos": "Dos cepillos de 1,2 m",
+    "cepillosT": "Cada uno combina cerdas duras y suaves. Unas válvulas regulan el agua que se gasta.",
+    "cuidado": "Sin microfisuras",
+    "cuidadoT": "El fabricante lo certifica con pruebas de electroluminiscencia. El robot pesa 82 kg y se mueve sobre orugas.",
+    "cerdas": "Una cerda para cada suciedad",
+    "azul": "Azul, suave",
+    "azulT": "Limpieza en seco",
+    "amarilla": "Amarilla, estándar",
+    "amarillaT": "Suciedad ligera, con agua",
+    "verde": "Verde, dura",
+    "verdeT": "Suciedad normal a profunda, con agua",
+    "roja": "Roja, muy dura",
+    "rojaT": "Suciedad pesada, con agua",
+    "fuente": "Fotos y datos técnicos:",
+    "campo": "Nuestro equipo en campo"
   }
 }

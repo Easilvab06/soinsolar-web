@@ -3,7 +3,7 @@ titulo: Hidrogeno Verde
 slug: instalacion-energias-renovables
 url: /energias-renovables/instalacion-energias-renovables
 traduccion: renewable-energy-installation
-imagen: /media/inicio/proyecto-3.jpg
+imagen: /media/servicios-imagenes/2026/instalacion-energias-renovables.jpg
 seo_titulo: Hidrogeno Verde
 padre: energias-renovables
 ---

@@ -83,7 +83,8 @@
   "servicios": {
     "titulo": "What we do for you",
     "incluye": "Also in this service",
-    "otros": "Other services"
+    "otros": "Other services",
+    "fotoPortada": "Cover photo:"
   },
   "beneficios": {
     "titulo": "Why it pays off",
@@ -264,5 +265,33 @@
     "titulo": "Where our projects are",
     "bajada": "Pick a department to see the ones we have published.",
     "nota": "{n} of the {total} published projects state their department. Only those appear on the map."
+  },
+  "robot": {
+    "titulo": "Cleaning with the SolarCleano F1 robot",
+    "foto": "SolarCleano F1 robot cleaning solar panels",
+    "bajada": "Dust cuts into what your panels produce. The F1 brushes them dry or with water, and a single operator drives it remotely.",
+    "velocidad": "40 m/min",
+    "velocidadT": "top speed",
+    "jornada": "≈ 2 MW",
+    "jornadaT": "per day, with one robot and one operator",
+    "salto": "70 cm",
+    "saltoT": "gaps between panels, crossed without lifting it off",
+    "control": "Driven remotely",
+    "controlT": "The remote reaches 200 m. The camera shows what is ahead of the robot, and sensors stop it before the edge.",
+    "cepillos": "Two 1.2 m brushes",
+    "cepillosT": "Each one combines hard and soft bristles. Valves regulate how much water is used.",
+    "cuidado": "No microcracks",
+    "cuidadoT": "Certified by the manufacturer with electroluminescence tests. The robot weighs 82 kg and moves on tracks.",
+    "cerdas": "A bristle for every kind of dirt",
+    "azul": "Blue, soft",
+    "azulT": "Dry cleaning",
+    "amarilla": "Yellow, standard",
+    "amarillaT": "Light soiling, with water",
+    "verde": "Green, hard",
+    "verdeT": "Normal to deep soiling, with water",
+    "roja": "Red, very hard",
+    "rojaT": "Heavy soiling, with water",
+    "fuente": "Photos and technical data:",
+    "campo": "Our team in the field"
   }
 }

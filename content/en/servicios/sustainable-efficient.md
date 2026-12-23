@@ -3,7 +3,7 @@ titulo: Sustainable efficient
 slug: sustainable-efficient
 url: /en/energy-efficiency/sustainable-efficient
 traduccion: edificios-sostenibles
-imagen: /media/servicios-imagenes/galeria-eficiencia-energetica/aerial-shot-industrial-buildings-bristol-england.jpg
+imagen: /media/servicios-imagenes/2026/edificios-sostenibles.jpg
 seo_titulo: Sustainable efficient
 padre: en/energy-efficiency
 ---
