@@ -1,0 +1,44 @@
+{
+  "name": "soinsolar-web",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "migrar": "node scripts/migrar.ts",
+    "redirecciones": "node scripts/redirecciones.ts",
+    "probar": "node scripts/probar-direcciones.ts",
+    "siluetas": "node scripts/siluetas.ts"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@types/node": "26.6.12",
+    "@types/nodemailer": "8.0.2",
+    "@types/turndown": "5.0.6",
+    "cheerio": "1.2.0",
+    "playwright": "1.66.1",
+    "sharp": "0.35.6",
+    "turndown": "7.2.5",
+    "turndown-plugin-gfm": "1.0.2",
+    "typescript": "7.1.2",
+    "yaml": "2.9.1"
+  },
+  "dependencies": {
+    "@nuxt/content": "3.17.1",
+    "@nuxt/fonts": "1.2.2",
+    "@nuxt/image": "2.2.1",
+    "@nuxt/ui": "4.13.3",
+    "@nuxtjs/i18n": "10.8.0",
+    "@nuxtjs/sitemap": "9.4.1",
+    "nodemailer": "11.1.0",
+    "nuxt": "4.7.1",
+    "tailwindcss": "4.3.5",
+    "zod": "4.6.7"
+  }
+}

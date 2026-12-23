@@ -1,0 +1,40 @@
+equipo:
+  - nombre: Leonardo Rodríguez
+    cargo: Community manager
+    foto: /media/paginas/equipo-de-trabajo/leonardo.jpg
+  - nombre: Arvey Antonio Varón
+    cargo: Director Logística
+    foto: /media/paginas/equipo-de-trabajo/harby.jpg
+  - nombre: Carol Lizeth Muñoz
+    cargo: Auxiliar Contable
+    foto: /media/paginas/equipo-de-trabajo/lizeth.jpg
+  - nombre: Andrés Gutiérrez
+    cargo: Administrativo y Contable
+    foto: /media/paginas/equipo-de-trabajo/andres.jpg
+  - nombre: Laura Quintana
+    cargo: Auxiliar SST
+    foto: /media/paginas/equipo-de-trabajo/laura.jpg
+  - nombre: Sebastián Vargas
+    cargo: Director SST y bienestar
+    foto: /media/paginas/equipo-de-trabajo/sebastian.jpg
+  - nombre: Mauricio Ortegón
+    cargo: Asesor Comercial
+    foto: /media/paginas/equipo-de-trabajo/mauricio.jpg
+  - nombre: Victor Castaño
+    cargo: Ingeniero Comercial
+    foto: /media/paginas/equipo-de-trabajo/victor.jpg
+  - nombre: Wilson Silva
+    cargo: Director Comercial
+    foto: /media/paginas/equipo-de-trabajo/wilson.jpg
+  - nombre: Yeslin Becerra
+    cargo: Ingeniera de Diseño
+    foto: /media/paginas/equipo-de-trabajo/yeslin.jpg
+  - nombre: Aldair Rojas
+    cargo: Ingeniero Operativo
+    foto: /media/paginas/equipo-de-trabajo/aldair.jpg
+  - nombre: Yeisson Mejia
+    cargo: Director Operativo y Mantenimiento
+    foto: /media/paginas/equipo-de-trabajo/jeisson.jpg
+  - nombre: Juan Pablo Arciniegas
+    cargo: Gerente Fundador
+    foto: /media/paginas/equipo-de-trabajo/juan-pablo.jpg

@@ -1,0 +1,266 @@
+{
+  "cta": {
+    "cotizar": "Cotizar mi proyecto",
+    "proyectos": "Ver proyectos"
+  },
+  "nav": {
+    "saltar": "Saltar al contenido",
+    "abrir": "Abrir menú",
+    "menu": "Menú",
+    "inicio": "Inicio",
+    "proyectos": "Proyectos",
+    "servicios": "Servicios",
+    "nosotros": "Nosotros",
+    "noticias": "Noticias",
+    "contacto": "Contacto",
+    "cotizar": "Cotizar",
+    "idioma": "English",
+    "migas": "Ruta de la página",
+    "barra": "Accesos rápidos"
+  },
+  "portada": {
+    "titulo1": "Tu energía",
+    "titulo2": "sale cada día a las 6 a. m.",
+    "bajada": "Paneles solares, baterías y cargadores para casas, empresas y fincas.",
+    "fotoAlt": "Vista aérea de la granja Don Pollo en Montenegro, Quindío, con filas de paneles solares entre los galpones",
+    "solEtiqueta": "Hora del día",
+    "solValor": "{hora}, {pct} % de la potencia máxima del día",
+    "pista": "Arrastra el sol",
+    "granja": "Granja Don Pollo, Montenegro, Quindío",
+    "granjaDatos": "918 paneles, 542,36 kWp y baterías de 645 kWh.",
+    "nota": "La foto es real. El cielo, la luz y la curva son ilustrativos."
+  },
+  "proyectos": {
+    "titulo": "De 20 paneles a 918",
+    "bajada": "Cada rectángulo es un panel que instalamos. Todos los proyectos están dibujados a la misma escala.",
+    "etiqueta": "{n} paneles dibujados a escala, uno por rectángulo",
+    "paneles": "{n} paneles",
+    "ahorro": "Ahorra {valor} al mes",
+    "ahorroMas": "Ahorra más de {valor} al mes",
+    "baterias": "Guarda energía en baterías de {n} kWh",
+    "con": "Con {aliado}",
+    "todos": "Todos los proyectos",
+    "verTodos": "Ver todos los proyectos",
+    "tipo": "Tipo de sistema",
+    "departamento": "Departamento",
+    "tamano": "Tamaño",
+    "cualquiera": "Todos",
+    "limpiar": "Quitar filtros",
+    "resultados": "Ningún proyecto | 1 proyecto | {count} proyectos",
+    "vacio": "Ningún proyecto cumple esos filtros. Quita alguno para ver más.",
+    "mas": "Ver más proyectos",
+    "relacionados": "Otros proyectos como este",
+    "galeria": "Fotos del proyecto",
+    "datos": {
+      "kwp": "Potencia instalada",
+      "paneles": "Paneles",
+      "panel_w": "Potencia por panel",
+      "baterias_kwh": "Baterías",
+      "ahorro_mensual_cop": "Ahorro mensual aprox.",
+      "co2_toneladas": "CO₂ evitado",
+      "lugar": "Lugar",
+      "cliente": "Cliente",
+      "aliado": "En alianza con",
+      "tipo": "Tipo"
+    },
+    "toneladas": "{n} toneladas"
+  },
+  "servicios": {
+    "titulo": "Qué hacemos por ti",
+    "incluye": "También en este servicio",
+    "otros": "Otros servicios"
+  },
+  "beneficios": {
+    "titulo": "Por qué vale la pena",
+    "retorno": "Recuperas la inversión",
+    "retornoTexto": "En promedio en 4 años, con la energía que generas y los incentivos tributarios del gobierno.",
+    "valor": "Tu propiedad vale más",
+    "valorTexto": "Un inmueble con energía renovable instalada puede aumentar su precio de venta.",
+    "tramites": "Nosotros hacemos los trámites",
+    "tramitesTexto": "Legalización, certificaciones y estudios de conexión corren por nuestra cuenta.",
+    "equipos": "Equipos con garantía",
+    "equiposTexto": "Trabajamos con marcas reconocidas en el mundo, con sus garantías y certificaciones.",
+    "anos": "Año {n}",
+    "recuperas": "Años 1 a 4: recuperas lo que invertiste",
+    "ahorras": "Desde ahí, el ahorro es tuyo",
+    "notaAnos": "Ilustración a partir del promedio de 4 años."
+  },
+  "proceso": {
+    "titulo": "De tu recibo a tus paneles",
+    "p1": "Envíanos tu recibo",
+    "p1t": "Con él vemos en detalle cómo consumes energía.",
+    "p2": "Recibe tu cotización",
+    "p2t": "La preparamos con tu consumo y tus datos de contacto.",
+    "p3": "Te visitamos",
+    "p3t": "Con la cotización aprobada, hacemos la visita técnica.",
+    "p4": "Firmamos y empezamos",
+    "p4t": "El contrato deja claros los términos y condiciones de tu proyecto."
+  },
+  "clientes": {
+    "titulo": "Han confiado en nosotros"
+  },
+  "pie": {
+    "terminos": "Términos y condiciones",
+    "trabaja": "Trabaja con nosotros",
+    "sgi": "Sistema integrado de gestión",
+    "pqrs": "PQRS",
+    "portafolio": "Portafolio digital",
+    "derechos": "Todos los derechos reservados",
+    "nav": "Enlaces legales"
+  },
+  "categorias": {
+    "inyeccion-a-la-red": "Conectados a la red",
+    "autonomos": "Autónomos",
+    "hibridos": "Híbridos",
+    "bombeo": "Bombeo solar",
+    "iluminacion": "Iluminación solar",
+    "electricos": "Sistemas eléctricos",
+    "estaciones-de-carga": "Estaciones de carga"
+  },
+  "tamanos": {
+    "casa": "Hasta 10 kWp",
+    "negocio": "De 10 a 50 kWp",
+    "empresa": "De 50 a 200 kWp",
+    "industria": "Más de 200 kWp"
+  },
+  "galeria": {
+    "abrir": "Ampliar foto {n} de {total}",
+    "titulo": "Foto {n} de {total}",
+    "anterior": "Foto anterior",
+    "siguiente": "Foto siguiente"
+  },
+  "noticias": {
+    "titulo": "Noticias",
+    "otras": "Más noticias",
+    "movilidad": "Movilidad eléctrica"
+  },
+  "nosotros": {
+    "titulo": "Nosotros",
+    "bajada": "¡Te solucionamos la vida!",
+    "mision": "Misión",
+    "vision": "Visión",
+    "valores": "Valores corporativos",
+    "equipo": "Nuestro equipo",
+    "video": "Video de presentación de Soinsolar",
+    "pie": "Nuestra camioneta en el acueducto de Piedras, Tolima.",
+    "verVideo": "Ver el video",
+    "iso": "ISO 9001:2015",
+    "isoT": "Certificación en energías renovables y movilidad sostenible.",
+    "bic": "Sociedad BIC",
+    "bicT": "La Superintendencia de Sociedades reconoció nuestro compromiso sostenible."
+  },
+  "contacto": {
+    "titulo": "Contacto",
+    "bajada": "Déjanos tus datos y te respondemos para empezar tu proyecto.",
+    "nombre": "Nombre",
+    "telefono": "Teléfono",
+    "email": "Correo electrónico",
+    "servicio": "¿Qué servicio necesitas?",
+    "elige": "Elige una opción",
+    "acepto": "Acepto los",
+    "terminos": "términos y condiciones",
+    "enviar": "Enviar mensaje",
+    "enviando": "Enviando…",
+    "enviado": "Mensaje enviado",
+    "enviadoTexto": "Recibimos tus datos. Te contactaremos por teléfono o correo.",
+    "otro": "Enviar otro mensaje",
+    "revisa": "Revisa los campos marcados.",
+    "foto": "Paneles solares del acueducto de Piedras, Tolima, vistos desde el aire"
+  },
+  "formServicios": {
+    "energias-renovables": "Energía solar",
+    "movilidad-electrica": "Cargadores y movilidad eléctrica",
+    "instalaciones-electricas": "Instalaciones eléctricas",
+    "mantenimiento": "Mantenimiento",
+    "eficiencia-energetica": "Eficiencia energética",
+    "visitas-tecnicas": "Visita técnica",
+    "diseno": "Diseño, interventoría e ingeniería",
+    "suministros": "Suministro de equipos",
+    "otro": "Otro"
+  },
+  "errores": {
+    "nombre": "Escribe tu nombre.",
+    "largo": "El texto es demasiado largo.",
+    "telefono": "Escribe un teléfono válido, por ejemplo 316 379 9455.",
+    "email": "Escribe un correo válido, por ejemplo nombre{'@'}correo.com.",
+    "servicio": "Elige un servicio.",
+    "acepta": "Acepta los términos para enviar el mensaje.",
+    "limite": "Ya enviaste varios mensajes. Espera 15 minutos o escríbenos por WhatsApp.",
+    "envio": "No pudimos enviar el mensaje. Tus datos siguen aquí: intenta de nuevo o escríbenos por WhatsApp."
+  },
+  "cotizador": {
+    "titulo": "Mañana vuelve a salir el sol",
+    "bajada": "Responde cuatro cosas y seguimos por WhatsApp.",
+    "tipo": "¿Para qué es?",
+    "tipos": {
+      "casa": "Casa",
+      "empresa": "Empresa",
+      "finca": "Finca",
+      "cargador": "Cargador"
+    },
+    "factura": "¿Cuánto pagas de energía al mes?",
+    "facturaAyuda": "En pesos. Si no lo sabes, déjalo vacío.",
+    "departamento": "¿En qué departamento?",
+    "nombre": "¿Cómo te llamas?",
+    "enviar": "Continuar en WhatsApp",
+    "llamar": "O llama a tu zona:",
+    "falta": {
+      "tipo": "Elige para qué es el proyecto.",
+      "departamento": "Elige un departamento.",
+      "nombre": "Escribe tu nombre."
+    },
+    "mensaje": {
+      "hola": "Hola, soy {nombre}.",
+      "casa": "Quiero cotizar energía solar para mi casa en {depto}.",
+      "empresa": "Quiero cotizar energía solar para mi empresa en {depto}.",
+      "finca": "Quiero cotizar energía solar para mi finca en {depto}.",
+      "cargador": "Quiero cotizar un cargador para vehículo eléctrico en {depto}.",
+      "factura": "Mi factura de energía es de unos {valor} al mes."
+    }
+  },
+  "zonas": {
+    "titulo": "Llama a tu zona",
+    "centro": "Centro y resto de Colombia",
+    "cundinamarca": "Cundinamarca",
+    "eje": "Eje Cafetero",
+    "sur": "Sur"
+  },
+  "trabaja": {
+    "texto": "Cuéntanos quién eres y qué sabes hacer. Escríbenos y te decimos cómo enviar tu hoja de vida.",
+    "boton": "Escribir por WhatsApp",
+    "mensaje": "Hola, quiero trabajar en Soinsolar."
+  },
+  "error": {
+    "t404": "Aquí no llega el sol",
+    "x404": "Esta página no existe o cambió de dirección. Prueba con una de estas:",
+    "t500": "Algo falló de nuestro lado",
+    "x500": "Vuelve a intentarlo en un momento o escríbenos.",
+    "inicio": "Ir al inicio"
+  },
+  "seo": {
+    "inicioT": "Energía solar y movilidad eléctrica en Colombia",
+    "inicioD": "Diseñamos e instalamos paneles solares, baterías y cargadores eléctricos para casas, empresas y fincas en Colombia. Cotiza por WhatsApp.",
+    "proyectosD": "Conoce los proyectos de energía solar, bombeo, iluminación y cargadores que Soinsolar ha instalado en Colombia. Filtra por tipo, departamento y tamaño.",
+    "serviciosD": "Energía solar, movilidad eléctrica, instalaciones eléctricas, mantenimiento, eficiencia energética y suministro de equipos en Colombia.",
+    "noticiasD": "Noticias de Soinsolar: reconocimientos, certificaciones, leyes y eventos del sector de energías renovables en Colombia.",
+    "nosotrosD": "Quiénes somos en Soinsolar: misión, visión, valores y el equipo que diseña e instala tu proyecto de energía.",
+    "contactoD": "Escríbenos o llama a la línea de tu zona para cotizar tu proyecto de energía solar o movilidad eléctrica."
+  },
+  "destacados": {
+    "casa": "Una casa",
+    "residencial": "Proyecto residencial",
+    "pollo": "Granja Don Pollo",
+    "v1": "$1.300.000",
+    "v9": "$9 millones",
+    "v20": "$20 millones",
+    "altCasa": "Casa con paneles solares en el techo",
+    "altOxxo": "Techo del centro de distribución OXXO con cuatro líneas de paneles",
+    "altKart": "Pista de karts vista desde el aire, con el techo cubierto de paneles",
+    "altPollo": "Fila de paneles entre dos galpones de la granja"
+  },
+  "mapa": {
+    "titulo": "Dónde están nuestros proyectos",
+    "bajada": "Toca un departamento para ver los que hemos publicado.",
+    "nota": "{n} de los {total} proyectos publicados indican su departamento. Solo esos aparecen en el mapa."
+  }
+}

@@ -1,0 +1,15 @@
+clientes:
+  - nombre: Energitel
+    logo: /media/logos/energitel.jpg
+  - nombre: Infibague
+    logo: /media/logos/infiibague.jpg
+  - nombre: Sena
+    logo: /media/logos/sena.jpg
+  - nombre: Alpina
+    logo: /media/logos/alpina.jpg
+  - nombre: Ibague
+    logo: /media/logos/alcaldia-ibague.jpg
+  - nombre: Cruz Roja
+    logo: /media/logos/cruz-roja.jpg
+  - nombre: Celsia
+    logo: /media/logos/celsia.jpg

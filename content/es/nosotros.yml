@@ -1,0 +1,9 @@
+# Textos de la página Nosotros, tal como estaban en el sitio anterior.
+resumen: Hemos desarrollado más de 300 proyectos en 8 departamentos de Colombia, tales como Huila, Cundinamarca, Valle del Cauca, Meta, Tolima, Atlántico y Risaralda. A nivel nacional contamos con sedes en las ciudades de Bogotá e Ibagué.
+mision: Empresa dedicada a prestar servicios de diseño, suministro, instalación, asesoría de sistemas generadores de energía limpia, movilidad sostenible, eficiencia energética, construcción y mantenimiento de infraestructura eléctrica, cumpliendo la normatividad vigente con un equipo humano profesional, técnico experto, y comprometido con la satisfacción de los clientes y otras partes interesadas.
+vision: Para el 2026 SOINSOLAR S.A.S. será reconocida a nivel local y nacional como una empresa que suministra soluciones en el sector eléctrico sostenible, garantizando el cumplimiento en la ejecución de todos los proyectos y asegurando el fortalecimiento de la organización.
+valores:
+  - { nombre: Responsabilidad, texto: "Asumir responsabilidad por las acciones y decisiones, tanto a nivel individual como organizacional." }
+  - { nombre: Compromiso, texto: "Cumplir con las responsabilidades y demostrar dedicación hacia los objetivos." }
+  - { nombre: Respeto, texto: "Tratar a los demás con respeto, cortesía y consideración, valorando la diversidad y fomentando un ambiente inclusivo." }
+  - { nombre: Integridad, texto: "Actuar con honestidad y ética en todas las interacciones." }
