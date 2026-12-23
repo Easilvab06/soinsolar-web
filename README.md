@@ -126,6 +126,12 @@ El sitio queda en el puerto 3000 (se cambia con la variable `PORT`). Delante va 
 
 Para publicar un cambio de contenido, repite `npm run build` y reinicia el servidor.
 
+## Versión en GitHub Pages
+
+Cada `git push` a `main` publica una copia en https://easilvab06.github.io/soinsolar-web/ (`.github/workflows/paginas.yml`). Para compilarla en tu computador, `npm run paginas`: queda en `dist/public`.
+
+Es una versión sin servidor: el formulario de contacto abre WhatsApp con el mensaje escrito y no hay redirecciones de direcciones antiguas. Si cambias el nombre del repositorio, cambia `BASE` en `nuxt.config.ts`.
+
 ## Direcciones del sitio anterior
 
 `redirecciones.json` tiene las que cambiaron (301). Puedes agregar líneas a mano. `npm run redirecciones` lo reescribe desde la migración.

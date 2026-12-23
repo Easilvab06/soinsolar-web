@@ -4,6 +4,7 @@ import { SERVICIOS_FORM, esquemaContacto } from '#shared/contacto'
 const { t } = useI18n()
 const localePath = useLocalePath()
 const idioma = useIdioma()
+const { estatico } = useRuntimeConfig().public
 const vacio = () => ({ nombre: '', telefono: '', email: '', servicio: '', acepta: false, sitio_web: '' })
 const datos = reactive(vacio())
 const errores = ref<Record<string, string>>({})
@@ -30,6 +31,12 @@ async function marcar() {
 async function enviar() {
   aviso.value = ''
   if (!validar()) return marcar()
+  // Sin servidor no hay correo: el mensaje queda escrito en WhatsApp y la persona lo envía.
+  if (estatico) {
+    const { nombre, telefono, email, servicio } = datos
+    window.open(whatsapp(t('contacto.mensaje', { nombre: nombre.trim(), servicio: t(`formServicios.${servicio}`), telefono: telefono.trim(), email: email.trim() })), '_blank', 'noopener')
+    return
+  }
   estado.value = 'enviando'
   try {
     await $fetch('/api/contacto', { method: 'POST', body: { ...datos, duracion: Date.now() - inicio } })
@@ -75,7 +82,7 @@ const terminos = computed(() => (idioma.value === 'en' ? '/en/terms-and-conditio
       <p v-if="errores.acepta" id="e-acepta" class="error">{{ t(errores.acepta) }}</p>
     </div>
     <p role="alert" class="error">{{ aviso }}</p>
-    <button type="submit" class="boton" :disabled="!activo || estado === 'enviando'">{{ estado === 'enviando' ? t('contacto.enviando') : t('contacto.enviar') }}</button>
+    <button type="submit" class="boton" :disabled="!activo || estado === 'enviando'">{{ estado === 'enviando' ? t('contacto.enviando') : t(estatico ? 'contacto.enviarWhatsapp' : 'contacto.enviar') }}</button>
   </form>
 </template>
 

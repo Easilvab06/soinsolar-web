@@ -32,6 +32,15 @@ const mapa = [
   ...fichas.filter((f) => f.en && !conPar.has(f.url)).map((f) => ({ loc: f.url })),
 ]
 
+/** Versión de muestra para GitHub Pages (npm run paginas): solo archivos, sin servidor y dentro de una carpeta. */
+const PAGINAS = process.env.PAGINAS === '1'
+const BASE = PAGINAS ? '/soinsolar-web/' : '/'
+
+/** El enlace de cambio de idioma sale del servidor sin la carpeta: se la agrega. */
+const conBase = (r: { fileName?: string; contents?: string }) => {
+  if (r.fileName?.endsWith('.html') && r.contents) r.contents = r.contents.replace(/(<a\s[^>]*?href=")\/(?!\/|soinsolar-web(?:[/"?#]))/g, `$1${BASE}`)
+}
+
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-01',
   // Las páginas enlazadas se precargan al acercarse al enlace, no al verlo: así no compiten con la foto principal.
@@ -55,14 +64,15 @@ export default defineNuxtConfig({
       { code: 'en', language: 'en', name: 'English', file: 'en.json' },
     ],
   },
-  runtimeConfig: { correo: { host: '', puerto: '587', usuario: '', clave: '', remitente: '', destino: '' } },
-  app: { head: { htmlAttrs: { lang: 'es' }, link: [{ rel: 'icon', href: '/favicon.png', type: 'image/png' }], meta: [{ name: 'theme-color', content: '#1F2B4E' }] } },
+  runtimeConfig: { public: { estatico: PAGINAS, origen: PAGINAS ? 'https://easilvab06.github.io' : SITIO }, correo: { host: '', puerto: '587', usuario: '', clave: '', remitente: '', destino: '' } },
+  app: { baseURL: BASE, head: { htmlAttrs: { lang: 'es' }, link: [{ rel: 'icon', href: `${BASE}favicon.png`, type: 'image/png' }], meta: [{ name: 'theme-color', content: '#1F2B4E' }] } },
   routeRules: {
     ...redirecciones,
     '/**': { headers: { 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin', 'x-frame-options': 'SAMEORIGIN' } },
     '/media/**': { headers: { 'cache-control': 'public, max-age=2592000' } },
     '/_ipx/**': { headers: { 'cache-control': 'public, max-age=2592000' } },
   },
-  nitro: { compressPublicAssets: true, prerender: { routes: [...new Set([...fijas, ...categorias, ...rutasContenido, '/sitemap.xml'])], crawlLinks: false } },
+  nitro: { ...(PAGINAS && { preset: 'github_pages', output: { dir: 'dist', publicDir: 'dist/public' }, hooks: { 'prerender:generate': conBase } }), compressPublicAssets: !PAGINAS, prerender: { routes: [...new Set([...fijas, ...categorias, ...rutasContenido, '/sitemap.xml'])], crawlLinks: false } },
+  ...(PAGINAS && { icon: { provider: 'iconify' as const } }), // sin servidor propio que entregue los iconos
   telemetry: false,
 })

@@ -21,7 +21,7 @@ export function usePagina(o: { titulo: string; descripcion?: string; imagen?: st
   const [es, en] = idioma === 'es' ? [esta, otra && abs(otra)] : [otra && abs(otra), esta]
   useSeoMeta({
     title: titulo, description: o.descripcion, ogTitle: titulo, ogDescription: o.descripcion, ogUrl: esta, ogType: o.tipo ?? 'website', ogSiteName: 'Soinsolar',
-    ogImage: SITIO + imagen, ogImageWidth: 1200, ogImageHeight: 630, ogLocale: idioma === 'es' ? 'es_CO' : 'en_US', twitterCard: 'summary_large_image',
+    ogImage: useRuntimeConfig().public.origen + imagen, ogImageWidth: 1200, ogImageHeight: 630, ogLocale: idioma === 'es' ? 'es_CO' : 'en_US', twitterCard: 'summary_large_image',
   })
   useHead({ link: [
     { rel: 'canonical', href: esta },

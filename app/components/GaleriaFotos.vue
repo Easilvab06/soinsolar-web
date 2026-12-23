@@ -1,6 +1,7 @@
 <script setup lang="ts">
 const props = defineProps<{ fotos: string[]; titulo: string }>()
 const { t } = useI18n()
+const publico = usePublico()
 const abierta = ref(false)
 const n = ref(0)
 const abrir = (i: number) => { n.value = i; abierta.value = true }
@@ -23,7 +24,7 @@ onBeforeUnmount(() => removeEventListener('keydown', tecla))
     <UModal v-model:open="abierta" fullscreen :title="t('galeria.titulo', { n: n + 1, total: fotos.length })" :description="titulo">
       <template #body>
         <div class="visor">
-          <img :key="fotos[n]" :src="fotos[n]" :alt="`${titulo}. ${t('galeria.titulo', { n: n + 1, total: fotos.length })}`">
+          <img :key="fotos[n]" :src="publico(fotos[n]!)" :alt="`${titulo}. ${t('galeria.titulo', { n: n + 1, total: fotos.length })}`">
           <div v-if="fotos.length > 1" class="mandos">
             <button type="button" class="boton" @click="mover(-1)">{{ t('galeria.anterior') }}</button>
             <button type="button" class="boton" @click="mover(1)">{{ t('galeria.siguiente') }}</button>

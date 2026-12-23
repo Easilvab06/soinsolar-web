@@ -9,6 +9,17 @@ const PASO = 12
 
 const { data } = await useAsyncData(`proyectos-${idioma.value}`, () => listarProyectos(idioma.value))
 const todos = computed(() => data.value ?? [])
+// Sin servidor, las fotos que aparecen al filtrar o ver más se crean al compilar. Mismas medidas y orden que TarjetaProyecto: de ellos sale el nombre del archivo.
+if (import.meta.server && import.meta.prerender && useRuntimeConfig().public.estatico) {
+  const img = useImage()
+  const crear = (src: string, format: string, quality: number) => img.getSizes(src, { sizes: 'xs:360px sm:640px', modifiers: { width: 640, height: 440, format, quality, fit: 'cover' } })
+  for (const { imagen } of todos.value) {
+    if (!imagen) continue
+    crear(imagen, 'webp', 66)
+    crear(imagen, 'avif', 50)
+    crear(imagen, 'webp', 50)
+  }
+}
 const depto = ref(''); const tamano = ref(''); const visibles = ref(PASO)
 
 // Los filtros viven en la dirección, para poder compartirlos. La página publicada es la misma para todos,

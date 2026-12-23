@@ -9,6 +9,8 @@
     "dev": "nuxt dev",
     "build": "nuxt build",
     "generate": "nuxt generate",
+    "paginas": "node scripts/paginas.ts",
+    "paginas:revisar": "node scripts/revisar-paginas.ts",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "migrar": "node scripts/migrar.ts",

@@ -151,6 +151,8 @@
     "acepto": "I accept the",
     "terminos": "terms and conditions",
     "enviar": "Send message",
+    "enviarWhatsapp": "Send via WhatsApp",
+    "mensaje": "Hi, I am {nombre}. I am interested in: {servicio}. My phone is {telefono} and my email is {email}.",
     "enviando": "Sending…",
     "enviado": "Message sent",
     "enviadoTexto": "We received your details. We will contact you by phone or email.",

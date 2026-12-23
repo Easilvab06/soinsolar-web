@@ -2,6 +2,7 @@
 definePageMeta({ i18n: { paths: { es: '/nosotros', en: '/history' } } })
 const { t } = useI18n()
 const idioma = useIdioma()
+const publico = usePublico()
 const FOTO = '/media/proyectos/piedras-tolima/dji-0740.jpg'
 usePagina({ titulo: t('nosotros.titulo'), descripcion: t('seo.nosotrosD'), imagen: FOTO })
 const { data } = await useAsyncData(`nosotros-${idioma.value}`, async () => {
@@ -12,12 +13,12 @@ const { data } = await useAsyncData(`nosotros-${idioma.value}`, async () => {
   ])
   return { n, equipo: (propio ?? es)?.equipo ?? [] }
 })
-const VIDEO = '/media/videos/presentacion-energia-solar-renovable-fotografico-versatil-blanco.mp4'
+const VIDEO = publico('/media/videos/presentacion-energia-solar-renovable-fotografico-versatil-blanco.mp4')
 
 // Quien fundó la empresa va primero y en grande.
 const esFundador = (p: any) => /fundador|found(er|ing)/i.test(p.cargo ?? '')
 // Silueta del fondo gris (npm run siluetas). Si una foto no la tiene, simplemente no se colorea.
-const silueta = (foto: string) => ({ '--silueta': `url("${foto.replace(/^.*\/([^/]+)\.\w+$/, '/media/siluetas/$1.webp')}")` })
+const silueta = (foto: string) => ({ '--silueta': `url("${publico(foto.replace(/^.*\/([^/]+)\.\w+$/, '/media/siluetas/$1.webp'))}")` })
 const equipo = computed(() => [...(data.value?.equipo ?? [])].sort((a: any, b: any) => +esFundador(b) - +esFundador(a)))
 const video = useTemplateRef('video')
 const reproduciendo = ref(false)

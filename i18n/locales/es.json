@@ -160,6 +160,8 @@
     "acepto": "Acepto los",
     "terminos": "términos y condiciones",
     "enviar": "Enviar mensaje",
+    "enviarWhatsapp": "Enviar por WhatsApp",
+    "mensaje": "Hola, soy {nombre}. Me interesa: {servicio}. Mi teléfono es {telefono} y mi correo es {email}.",
     "enviando": "Enviando…",
     "enviado": "Mensaje enviado",
     "enviadoTexto": "Recibimos tus datos. Te contactaremos por teléfono o correo.",

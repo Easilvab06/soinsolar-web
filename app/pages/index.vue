@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const { t } = useI18n()
+const publico = usePublico()
 const { data: clientes } = await useAsyncData('clientes', () => queryCollection('clientes').first())
 usePagina({ titulo: `Soinsolar | ${t('seo.inicioT')}`, descripcion: t('seo.inicioD') })
 </script>
@@ -48,7 +49,7 @@ usePagina({ titulo: `Soinsolar | ${t('seo.inicioT')}`, descripcion: t('seo.inici
     <section v-if="clientes" class="clientes diferida" aria-labelledby="t-clientes">
       <div class="marco">
         <h2 id="t-clientes">{{ t('clientes.titulo') }}</h2>
-        <ul><li v-for="c in clientes.clientes" :key="c.nombre"><img :src="c.logo" :alt="c.nombre" loading="lazy" height="72"></li></ul>
+        <ul><li v-for="c in clientes.clientes" :key="c.nombre"><img :src="publico(c.logo)" :alt="c.nombre" loading="lazy" height="72"></li></ul>
       </div>
     </section>
   </div>
