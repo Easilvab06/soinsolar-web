@@ -32,7 +32,8 @@
   },
   "proyectos": {
     "titulo": "De 20 paneles a 918",
-    "bajada": "Cada rectángulo es un panel que instalamos. Todos los proyectos están dibujados a la misma escala.",
+    "bajada": "Cada rectángulo es un panel. Elige un proyecto y mira cuántos instalamos.",
+    "elige": "Elige un proyecto",
     "etiqueta": "{n} paneles dibujados a escala, uno por rectángulo",
     "paneles": "{n} paneles",
     "ahorro": "Ahorra {valor} al mes",

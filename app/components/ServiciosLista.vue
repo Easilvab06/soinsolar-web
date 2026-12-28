@@ -4,8 +4,7 @@ const idioma = useIdioma()
 const { t } = useI18n()
 const ORDEN = idioma.value === 'en' ? ['renewable-energy', 'electric-mobility', 'electrical-installations', 'maintenance', 'energy-efficiency', 'technical-visits', 'design-audit-and-engineering', 'equipment-supplies', 'renewable-inventions'] : ['energias-renovables', 'movilidad-electrica', 'instalaciones-electricas', 'mantenimiento', 'eficiencia-energetica', 'visitas-tecnicas', 'diseno-interventoria-e-ingenieria', 'suministros-de-equipos', 'invenciones-renovables']
 const { data } = await useAsyncData(`servicios-portada-${idioma.value}`, () => queryCollection(`servicios_${idioma.value}`).select('titulo', 'slug', 'url', 'resumen', 'imagen', 'galeria').where('slug', 'IN', ORDEN).all())
-// El resumen original de energías renovables quedó en inglés; se espera el visto bueno de la traducción.
-const servicios = computed(() => (data.value ?? []).slice().sort((a, b) => ORDEN.indexOf(a.slug) - ORDEN.indexOf(b.slug)).map((s) => ({ ...s, resumen: s.resumen === 'Save energy sustainably' && idioma.value === 'es' ? '' : s.resumen?.replace(/\.$/, ''), foto: s.imagen ?? s.galeria?.[0] })))
+const servicios = computed(() => (data.value ?? []).slice().sort((a, b) => ORDEN.indexOf(a.slug) - ORDEN.indexOf(b.slug)).map((s) => ({ ...s, resumen: s.resumen?.replace(/\.$/, ''), foto: s.imagen ?? s.galeria?.[0] })))
 const activo = ref(0)
 const seccion = useTemplateRef('seccion')
 const fija = ref(false)
@@ -93,7 +92,11 @@ onBeforeUnmount(() => { removeEventListener('resize', consulta); removeEventList
 }
 @media (min-width: 64rem) and (min-height: 43rem) and (prefers-reduced-motion: no-preference) {
   .recorrido { height: 330svh; }
-  .inmersivo { position: sticky; top: 0; height: 100svh; }
+  .inmersivo { position: sticky; top: 0; height: 100svh; padding-block: calc(5.2rem + 1svh) 1.5svh; }
+  /* La letra no cambia: en pantallas bajas solo se cierran los espacios, para que quepan los nueve servicios. */
+  .inmersivo .titulo { font-size: min(clamp(2.2rem, 1.2rem + 3.6vw, 4.4rem), 8svh); }
+  .inmersivo ul { margin-top: clamp(0.75rem, 10svh - 3.5rem, 2.25rem); gap: clamp(0.4rem, 3.2svh - 0.85rem, 1rem); }
+  .inmersivo a { padding-block: clamp(0.2rem, 1.6svh - 0.47rem, 0.42rem); }
   .fondos img { scale: 1.08; transition: opacity 0.6s, scale 1.6s cubic-bezier(0.22, 1, 0.36, 1); } .fondos img.visible { scale: 1; }
 }
 @supports (animation-timeline: view()) { @media (prefers-reduced-motion: no-preference) {

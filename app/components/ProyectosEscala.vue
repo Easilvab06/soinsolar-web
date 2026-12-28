@@ -18,29 +18,82 @@ const { data: enlaces } = await useAsyncData(`destacados-${idioma.value}`, async
   return Object.fromEntries(es.map((e) => [e.url, en.find((x) => x.slug === e.traduccion)?.url]))
 })
 const lista = computed(() => base.map((b) => ({ ...b, url: enlaces.value ? enlaces.value[b.url!] : b.url })))
+
+const activo = ref(base.length - 1)
+const cuenta = ref(base[base.length - 1]!.paneles) // paneles encendidos ahora mismo
+const seccion = useTemplateRef('seccion')
+const pestanas = useTemplateRef<HTMLButtonElement[]>('pestanas')
+let cuadro = 0
+let turno: ReturnType<typeof setTimeout> | undefined
+let vigia: IntersectionObserver | undefined
+const quieto = () => matchMedia('(prefers-reduced-motion: reduce)').matches
+
+function mostrar(i: number) {
+  activo.value = i
+  cancelAnimationFrame(cuadro)
+  const desde = cuenta.value; const hasta = base[i]!.paneles
+  if (quieto()) { cuenta.value = hasta; return }
+  const inicio = performance.now()
+  const paso = (ahora: number) => {
+    const p = Math.min(1, Math.max(0, (ahora - inicio) / 1000))
+    cuenta.value = Math.round(desde + (hasta - desde) * (1 - (1 - p) ** 3))
+    if (p < 1) cuadro = requestAnimationFrame(paso)
+  }
+  cuadro = requestAnimationFrame(paso)
+}
+// La primera vez que se ve, recorre los cuatro proyectos de menor a mayor y se queda en el más grande.
+function recorrer(i = 0) {
+  mostrar(i)
+  if (i < base.length - 1) turno = setTimeout(() => recorrer(i + 1), 1300)
+}
+function detener() { clearTimeout(turno); vigia?.disconnect() }
+function elegir(i: number) { detener(); mostrar(i) }
+function conTeclas(e: KeyboardEvent) {
+  const n = base.length
+  const destino = ({ ArrowRight: (activo.value + 1) % n, ArrowLeft: (activo.value + n - 1) % n, Home: 0, End: n - 1 } as Record<string, number>)[e.key]
+  if (destino === undefined) return
+  e.preventDefault()
+  elegir(destino)
+  pestanas.value?.[destino]?.focus()
+}
+onMounted(() => {
+  const s = seccion.value
+  if (!s || quieto() || s.getBoundingClientRect().top < innerHeight) return
+  activo.value = 0; cuenta.value = 0
+  vigia = new IntersectionObserver(([e]) => { if (e?.isIntersecting) { vigia?.disconnect(); recorrer() } }, { rootMargin: '0px 0px -45% 0px' })
+  vigia.observe(s)
+})
+onBeforeUnmount(() => { detener(); cancelAnimationFrame(cuadro) })
 </script>
 
 <template>
-  <section id="proyectos" class="proyectos diferida" aria-labelledby="t-proyectos">
+  <section id="proyectos" ref="seccion" class="proyectos diferida" aria-labelledby="t-proyectos">
     <div class="marco">
       <header>
         <h2 id="t-proyectos" class="titulo">{{ t('proyectos.titulo') }}</h2>
         <p>{{ t('proyectos.bajada') }}</p>
       </header>
-      <div class="escala">
-        <article v-for="p in lista" :key="p.clave" :class="p.clave">
-          <CampoPaneles class="ancho" :paneles="p.paneles" :filas="10" :columnas="92" :etiqueta="t('proyectos.etiqueta', { n: p.paneles })" />
-          <CampoPaneles class="angosto" :paneles="p.paneles" :filas="20" :columnas="46" :etiqueta="t('proyectos.etiqueta', { n: p.paneles })" />
-          <div class="ficha">
-            <div>
-              <h3>{{ t('proyectos.paneles', { n: p.paneles }) }}</h3>
-              <p class="nombre"><NuxtLink v-if="p.url" class="enlace" :to="p.url">{{ p.nombre }}</NuxtLink><template v-else>{{ p.nombre }}</template></p>
-              <p>{{ p.lugar }}<template v-if="p.aliado">. {{ t('proyectos.con', { aliado: p.aliado }) }}</template></p>
-              <p>{{ cifra(p.kwp, idioma) }} kWp. {{ p.extra }}.</p>
+      <div class="obra sobre-oscuro" @focusin="detener" @pointerdown="detener">
+        <div class="escena">
+          <article v-for="(p, i) in lista" :id="`obra-${p.clave}`" :key="p.clave" role="tabpanel" :aria-labelledby="`ver-${p.clave}`" :class="{ visible: i === activo }">
+            <NuxtImg format="webp" :src="p.foto" :alt="p.alt" width="1600" height="900" fit="cover" sizes="xs:640px sm:900px lg:1280px" loading="lazy" />
+            <div class="ficha">
+              <h3><span class="sr-only">{{ t('proyectos.paneles', { n: p.paneles }) }}</span><span aria-hidden="true">{{ t('proyectos.paneles', { n: i === activo ? cuenta : p.paneles }) }}</span></h3>
+              <div class="datos">
+                <p class="nombre"><NuxtLink v-if="p.url" class="enlace" :to="p.url">{{ p.nombre }}</NuxtLink><template v-else>{{ p.nombre }}</template></p>
+                <p>{{ p.lugar }}<template v-if="p.aliado">. {{ t('proyectos.con', { aliado: p.aliado }) }}</template></p>
+                <p>{{ cifra(p.kwp, idioma) }} kWp. {{ p.extra }}.</p>
+              </div>
             </div>
-            <NuxtImg format="webp" v-if="p.foto" :src="p.foto" :alt="p.alt" width="960" height="540" sizes="xs:400px sm:640px lg:720px" loading="lazy" />
-          </div>
-        </article>
+          </article>
+        </div>
+        <div class="selector" role="tablist" :aria-label="t('proyectos.elige')" @keydown="conTeclas">
+          <button v-for="(p, i) in lista" :id="`ver-${p.clave}`" :key="p.clave" ref="pestanas" type="button" role="tab" :aria-selected="i === activo" :aria-controls="`obra-${p.clave}`" :tabindex="i === activo ? 0 : -1" @click="elegir(i)">
+            <strong>{{ p.paneles }}</strong><span>{{ p.nombre }}</span>
+          </button>
+        </div>
+        <CampoEncendido class="ancho" :total="918" :encendidos="cuenta" :filas="9" />
+        <CampoEncendido class="angosto" :total="918" :encendidos="cuenta" :filas="17" />
       </div>
       <NuxtLink class="boton todos" :to="localePath('proyectos')">{{ t('proyectos.verTodos') }}</NuxtLink>
     </div>
@@ -48,26 +101,40 @@ const lista = computed(() => base.map((b) => ({ ...b, url: enlaces.value ? enlac
 </template>
 
 <style scoped>
-.proyectos { background: var(--color-bruma); padding-block: clamp(4.5rem, 9vw, 8rem); }
-
-.todos { margin-top: 3.5rem; }
-header { max-width: 40rem; }
-header p { margin-top: 1rem; font-size: 1.125rem; }
-.escala { container-type: inline-size; display: grid; gap: 4rem; margin-top: 3.5rem; }
+.proyectos { background: var(--color-bruma); padding-block: clamp(4rem, 7vw, 6rem); }
+header p { margin-top: 1rem; font-size: 1.125rem; max-width: 34rem; }
+.obra { margin-top: 2rem; padding: 0.5rem; border-radius: 1.5rem; background: var(--color-noche-hondo); color: #fff; }
+.escena { position: relative; isolation: isolate; display: grid; height: 24.5rem; overflow: hidden; border-radius: 1.1rem; }
+article { grid-area: 1 / 1; position: relative; display: flex; align-items: flex-end; min-width: 0; min-height: 0; visibility: hidden; opacity: 0; transition: opacity 0.5s, visibility 0s 0.5s; }
+article.visible { z-index: 1; visibility: visible; opacity: 1; transition: opacity 0.5s; }
+article img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; scale: 1.07; transition: scale 1.8s cubic-bezier(0.22, 1, 0.36, 1); }
+article.visible img { scale: 1; }
+article::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgb(21 30 57 / 0.96) 8%, rgb(21 30 57 / 0.74) 40%, transparent 74%); }
+.ficha { position: relative; z-index: 1; width: 100%; padding: 1.25rem 1rem; }
+h3 { font-size: clamp(2.9rem, 8.4vw, 7rem); letter-spacing: -0.05em; line-height: 0.95; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.datos { margin-top: 0.9rem; }
+.nombre { margin-bottom: 0.3rem; font-size: 1.25rem; font-weight: 600; }
+.selector { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.35rem; margin-block: 0.5rem; }
+.selector button { display: grid; align-content: center; min-height: 3.25rem; padding: 0.6rem 0.9rem; border-radius: 0.75rem; text-align: left; line-height: 1.25; color: #c6d3ea; cursor: pointer; transition: background-color 0.25s, color 0.25s; }
+.selector button:hover { background: rgb(255 255 255 / 0.09); color: #fff; }
+.selector [aria-selected="true"], .selector [aria-selected="true"]:hover { background: var(--color-sol); color: var(--color-noche); }
+.selector strong { font-size: 1.4rem; font-weight: 600; letter-spacing: -0.03em; }
 .ancho { display: none; }
-.ficha { display: grid; gap: 1.25rem; margin-top: 1.25rem; }
-h3 { font-size: 1.75rem; }
-.nombre { margin-top: 0.4rem; font-size: 1.125rem; font-weight: 600; }
-.ficha img { border-radius: 1.25rem; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
-@media (min-width: 64rem) {
-  .ancho { display: block; } .angosto { display: none; }
-  .escala { grid-template-columns: 17% 1fr 43%; gap: 5.5rem 4%; }
-  .pollo { grid-column: 1 / -1; }
-  .pollo .ficha { grid-template-columns: 1fr 58%; gap: 4%; align-items: start; }
-  .pollo h3 { font-size: clamp(3rem, 5vw, 4.5rem); }
+.todos { margin-top: 2rem; }
+@media (max-width: 47.99rem) {
+  .selector button { padding-inline: 0.25rem; text-align: center; }
+  .selector span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
-@supports (animation-timeline: view()) { @media (prefers-reduced-motion: no-preference) {
-  article { view-timeline: --obra; }
-  article :deep(.malla) { animation: instalar linear both; animation-timeline: --obra; animation-range: entry 5% cover 45%; }
-} }
+@media (min-width: 48rem) {
+  .ancho { display: block; } .angosto { display: none; }
+  .obra { padding: 0.75rem; }
+  .escena { height: clamp(22rem, 50svh, 34rem); }
+  .ficha { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; padding: clamp(1.5rem, 2.5vw, 2.25rem); }
+  .datos { flex: 0 0 min(24rem, 42%); margin: 0; }
+  .selector { margin-block: 0.75rem; }
+}
+@media (min-width: 64rem) {
+  header { display: grid; grid-template-columns: 1fr 26rem; gap: 2rem; align-items: end; }
+  header p { margin: 0; }
+}
 </style>

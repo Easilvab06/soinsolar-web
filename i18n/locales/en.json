@@ -32,7 +32,8 @@
   },
   "proyectos": {
     "titulo": "From 20 panels to 918",
-    "bajada": "Each rectangle is a panel we installed. All projects are drawn to the same scale.",
+    "bajada": "Each rectangle is a panel. Pick a project to see how many we installed.",
+    "elige": "Pick a project",
     "etiqueta": "{n} panels drawn to scale, one per rectangle",
     "paneles": "{n} panels",
     "ahorro": "Saves {valor} COP a month",
