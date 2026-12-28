@@ -5,8 +5,8 @@ url: /en/maintenance/electrical-installations-mantenimiento
 traduccion: instalaciones-electrica-mantenimiento
 imagen: /media/servicios-imagenes/2026/instalaciones-electrica-mantenimiento.jpg
 seo_titulo: Electrical installations
-seo_descripcion: Electrical installations
+seo_descripcion: We inspect and maintain your electrical installations so they work well, use less energy and stay safe.
 padre: en/maintenance
 ---
 
-We offer maintenance services for your electrical installations, guaranteeing greater energy efficiency and safety in your buildings. Ensure the correct functioning of your systems with our reliable solutions.
+We inspect and maintain your electrical installations so they work well, use less energy and stay safe.

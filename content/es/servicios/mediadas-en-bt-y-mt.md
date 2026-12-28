@@ -1,14 +1,16 @@
 ---
-titulo: Mediadas en BT y MT
+titulo: Mediciones en baja y media tensión
 slug: mediadas-en-bt-y-mt
 url: /instalaciones-electricas/mediadas-en-bt-y-mt
 traduccion: measurements-in-bt-and-mt
 imagen: /media/servicios-imagenes/2026/mediadas-en-bt-y-mt.jpg
-seo_titulo: Mediadas en BT y MT
-seo_descripcion: Mediadas en BT y MT
+seo_titulo: Mediciones en baja y media tensión
+seo_descripcion: Medimos sistemas de baja y media tensión para saber en qué estado están.
 padre: instalaciones-electricas
 ---
 
-Ofrecemos un servicio profesional de mediciones eléctricas en sistemas de media y baja tensión, diseñado para detectar posibles pérdidas de energía, optimizar el rendimiento de tus instalaciones y garantizar su seguridad. Nuestro equipo de expertos utiliza equipos de última generación para realizar pruebas precisas que evalúan el estado de los sistemas eléctricos, identificando fallos, conexiones deficientes o puntos de ineficiencia.
+Medimos sistemas de baja y media tensión para saber en qué estado están.
 
-Además de detectar pérdidas de energía, nuestras mediciones ayudan a prevenir sobrecargas, cortocircuitos y otros riesgos eléctricos que podrían comprometer la estabilidad y operatividad de tus instalaciones. Este servicio es ideal para empresas, industrias y proyectos que buscan mejorar su eficiencia energética y reducir costos operativos mientras cumplen con las normativas eléctricas vigentes.
+-   **Detectamos** pérdidas de energía y malas conexiones.
+-   **Prevenimos** sobrecargas y cortocircuitos.
+-   **Te ayudamos** a reducir costos y cumplir la normativa.

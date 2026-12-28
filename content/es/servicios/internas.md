@@ -1,16 +1,15 @@
 ---
-titulo: Internas
+titulo: Instalaciones internas
 slug: internas
 url: /instalaciones-electricas/internas
 traduccion: internal
 imagen: /media/servicios-imagenes/2026/internas.jpg
-seo_titulo: Internas
-seo_descripcion: Instalaciones internas
+seo_titulo: Instalaciones internas
+seo_descripcion: Instalamos y mantenemos la red eléctrica de casas, oficinas, locales e industrias.
 padre: instalaciones-electricas
 ---
 
-Realizamos la instalación y mantenimiento de sistemas eléctricos internos en viviendas, oficinas, locales comerciales e industrias, garantizando un funcionamiento seguro, eficiente y adaptado a las necesidades de cada espacio.
+Instalamos y mantenemos la red eléctrica de casas, oficinas, locales e industrias.
 
-En la instalación, diseñamos y configuramos el cableado, puntos de conexión, tableros eléctricos y demás componentes necesarios para el correcto suministro de energía dentro del inmueble. En el mantenimiento, llevamos a cabo revisiones periódicas, detección y corrección de fallas, ajustes de conexiones y actualizaciones de sistemas para asegurar su rendimiento óptimo.
-
-Nuestro servicio está enfocado en cumplir con los estándares más altos de calidad y seguridad, optimizando la distribución eléctrica interna para reducir costos y mejorar la eficiencia energética.
+-   **Instalación:** cableado, puntos de conexión y tableros.
+-   **Mantenimiento:** revisiones, corrección de fallas y actualización del sistema.

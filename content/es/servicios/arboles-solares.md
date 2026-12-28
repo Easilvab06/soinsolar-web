@@ -1,12 +1,12 @@
 ---
-titulo: Arboles solares
+titulo: Árboles solares
 slug: arboles-solares
 url: /invenciones-renovables/arboles-solares
 traduccion: solar-trees
 imagen: /media/servicios-imagenes/arboles-solares/20240906-090902.jpg
-seo_titulo: Arboles solares
-seo_descripcion: Arboles solares
+seo_titulo: Árboles solares
+seo_descripcion: Estructuras con forma de árbol que generan energía solar y embellecen parques, plazas y espacios privados. Dan iluminación y carga para celulares.
 padre: invenciones-renovables
 ---
 
-Diseñamos estructuras especiales y estéticas para todo tipo de espacios públicos o privados que brindan energía de manera autónoma y rápida.
+Estructuras con forma de árbol que generan energía solar y embellecen parques, plazas y espacios privados. Dan iluminación y carga para celulares.

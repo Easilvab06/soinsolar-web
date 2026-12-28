@@ -5,8 +5,8 @@ url: /diseno-interventoria-e-ingenieria/estudios-estructurales
 traduccion: structural-studies
 imagen: /media/servicios-imagenes/2026/estudios-estructurales.jpg
 seo_titulo: Estudios estructurales
-seo_descripcion: Estudios estructurales
+seo_descripcion: Calculamos y verificamos que la estructura soporte los paneles, el viento y las demás condiciones del lugar.
 padre: diseno-interventoria-e-ingenieria
 ---
 
-Ofrecemos **estudios estructurales especializados** para garantizar la seguridad, durabilidad y eficiencia de las **estructuras metálicas** que soportan paneles solares. Nuestro equipo de expertos realiza un análisis detallado que incluye el diseño, cálculo y verificación de las estructuras, asegurando que soporten las condiciones climáticas y de carga específicas del proyecto.
+Calculamos y verificamos que la estructura soporte los paneles, el viento y las demás condiciones del lugar.

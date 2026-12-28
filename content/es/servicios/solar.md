@@ -5,10 +5,8 @@ url: /servicios/solar
 traduccion: solar-en
 imagen: /media/servicios-imagenes/2026/solar.jpg
 seo_titulo: Energía Solar
-seo_descripcion: Cotiza de manera rápida y sencilla tu proyecto de generación de energía y descubre los beneficios que tenemos para ti
+seo_descripcion: Instalamos paneles solares para que produzcas tu propia energía, pagues menos en la factura y cuides el ambiente. Diseñamos cada sistema según tu consumo.
 padre: servicios
 ---
 
-## **Descripción**
-
-Nuestros servicios garantizan la eficiencia energética, la reducción de costos y la contribución a la sostenibilidad ambiental. Utilizamos tecnología de punta y materiales de alta calidad para asegurar el mejor rendimiento. Con nuestras soluciones, tu empresa puede lograr un ahorro significativo en la factura eléctrica y mejorar su compromiso con el cuidado del medio ambiente.
+Instalamos paneles solares para que produzcas tu propia energía, pagues menos en la factura y cuides el ambiente. Diseñamos cada sistema según tu consumo.

@@ -3,7 +3,7 @@ titulo: Technical Visits
 slug: technical-visits
 url: /en/technical-visits
 traduccion: visitas-tecnicas
-resumen: Realizamos inspecciones de instalaciones eléctricas.
+resumen: We inspect electrical installations.
 icono: /media/inicio/iconos-beneficios/ic-visitas-tecnicas.png
 imagen: /media/servicios-imagenes/2026/visitas-tecnicas.jpg
 seo_titulo: Technical Visits
@@ -11,10 +11,10 @@ seo_titulo: Technical Visits
 
 ## Project feasibility
 
-Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt oreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.
+We visit your property, check the electrical installations and estimate the cost of the project.
 
-[Know more](https://wa.me/573163799455)
+[Learn more](https://wa.me/573163799455)
 
-## Preparation of reports
+## Report
 
-Anim pariatur cliche reprehenderit, enim eiusmod high life accusamus terry richardson ad squid. 3 wolf moon officia aute, non cupidatat skateboard dolor brunch. Food truck quinoa nesciunt laborum eiusmod. Brunch 3 wolf moon tempor, sunt aliqua put a bird on it squid single-origin coffee nulla assumenda shoreditch et. Nihil anim keffiyeh helvetica, craft beer labore wes anderson cred nesciunt sapiente ea proident.
+We give you a clear report so you know whether your project is viable and can decide with confidence.

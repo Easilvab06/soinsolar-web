@@ -8,15 +8,14 @@ const propio = computed(() => doc.url.replace(/^\/(en\/)?/, ''))
 const raiz = (p?: string) => p?.replace(/^en\//, '').split('/')[0]
 const padre = computed(() => (doc.padre ? data.value?.find((s) => !s.padre && raiz(s.url.slice(1)) === raiz(doc.padre)) : undefined))
 const hijos = computed(() => (data.value ?? []).filter((s) => s.padre && s.url !== doc.url && raiz(s.padre) === (doc.padre ? raiz(doc.padre) : propio.value)))
-const resumen = computed(() => (doc.resumen === 'Save energy sustainably' && idioma.value === 'es' ? undefined : doc.resumen))
 // La página de mantenimiento presenta el robot de limpieza.
 const conRobot = ['mantenimiento', 'maintenance'].includes(doc.slug)
-useDatos({ '@type': 'Service', name: doc.titulo, description: doc.seo_descripcion ?? resumen.value, url: SITIO + doc.url, image: doc.imagen ? SITIO + doc.imagen : undefined, areaServed: { '@type': 'Country', name: 'Colombia' }, provider: { '@id': `${SITIO}/#organizacion` } })
+useDatos({ '@type': 'Service', name: doc.titulo, description: doc.seo_descripcion ?? doc.resumen, url: SITIO + doc.url, image: doc.imagen ? SITIO + doc.imagen : undefined, areaServed: { '@type': 'Country', name: 'Colombia' }, provider: { '@id': `${SITIO}/#organizacion` } })
 </script>
 
 <template>
   <article>
-    <CabeceraPagina :titulo="doc.titulo" :foto="doc.imagen ?? doc.galeria?.[0]" :hora="9.5" :bajada="resumen" :migas="[{ texto: t('nav.servicios'), a: localePath('servicios') }, ...(padre ? [{ texto: padre.titulo, a: padre.url }] : [])]"><a href="#cotizar" class="boton">{{ t('cta.cotizar') }}</a></CabeceraPagina>
+    <CabeceraPagina :titulo="doc.titulo" :foto="doc.imagen ?? doc.galeria?.[0]" :hora="9.5" :bajada="doc.resumen" :migas="[{ texto: t('nav.servicios'), a: localePath('servicios') }, ...(padre ? [{ texto: padre.titulo, a: padre.url }] : [])]"><a href="#cotizar" class="boton">{{ t('cta.cotizar') }}</a></CabeceraPagina>
     <div class="marco cuerpo">
       <div class="dos">
         <ContentRenderer :value="doc" class="prosa" />

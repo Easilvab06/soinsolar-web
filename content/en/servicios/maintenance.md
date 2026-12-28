@@ -3,7 +3,7 @@ titulo: Maintenance
 slug: maintenance
 url: /en/maintenance
 traduccion: mantenimiento
-resumen: Aseguramos el óptimo funcionamiento de sus sistemas
+resumen: We keep your systems running well
 icono: /media/inicio/iconos-beneficios/ic-mantenimiento.png
 imagen: /media/servicios-imagenes/mantenimiento/solarcleano-f1/detalle.jpg
 galeria:
@@ -15,10 +15,10 @@ galeria:
 seo_titulo: Maintenance
 ---
 
-## Preventive Maintenance
+## Preventive maintenance
 
-Preventative maintenance is essential to maintaining optimal performance of your renewable energy systems. Our experts perform regular inspections, adjustments and cleaning to prevent failures and maximize efficiency. Trust us to extend the life of your solar panels, wind turbines and other components.
+We inspect, adjust and clean your equipment to prevent failures and extend its life.
 
 ## Continuous monitoring
 
-Our continuous monitoring service ensures your renewable energy systems are operating optimally. We use advanced technology to monitor performance, detect potential problems and take preventive measures. Trust us to keep your solar panels, wind turbines and other components in their best condition.
+We track your system's performance to detect problems in time.

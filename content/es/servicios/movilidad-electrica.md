@@ -3,7 +3,7 @@ titulo: Movilidad Eléctrica
 slug: movilidad-electrica
 url: /movilidad-electrica
 traduccion: electric-mobility
-resumen: Instalación de cargador profesional
+resumen: Instalamos cargadores para vehículos eléctricos
 icono: /media/inicio/iconos-beneficios/ic-movilidad-electrica.png
 imagen: /media/servicios-imagenes/2026/movilidad-electrica.jpg
 galeria:
@@ -15,16 +15,14 @@ galeria:
 seo_titulo: Movilidad Eléctrica
 ---
 
-## EDC Rápida
+## Carga rápida
 
-Nuestras estaciones de carga rápida ofrecen recargas ultrarrápidas para tus autos eléctricos. Reduce el tiempo de carga y mantén tu movilidad sin interrupciones.
+Estaciones que recargan tu vehículo eléctrico en menos tiempo, para que sigas tu camino.
 
 ![](/media/servicios-imagenes/movilidad-electrica/imagen-de-whatsapp-2024-08-16-a-las-131052-845434c1.jpg)![](/media/servicios-imagenes/edc-rapida.jpg)
 
-## EDC Lenta
+## Carga lenta
 
-**Estaciones de carga lenta**
-
-Confía en nuestro equipo especializado para la **instalación de cargadores vehiculares eléctricos**. Desde tu hogar hasta tu empresa, garantizamos una carga eficiente y sostenible para tus vehículos eléctricos
+Cargadores para tu casa o empresa, ideales para cargar mientras el vehículo está estacionado.
 
 ![](/media/whatsapp-image-2023-12-18-at-132747.jpeg)

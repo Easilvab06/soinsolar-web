@@ -5,7 +5,8 @@ url: /en/equipment-supplies/batteries
 traduccion: baterias
 imagen: /media/servicios-imagenes/2026/baterias.jpg
 seo_titulo: Batteries
+seo_descripcion: They store the energy your panels produce so you can use it at night or where the grid does not reach. We help you choose the capacity you need.
 padre: en/equipment-supplies
 ---
 
-Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestias nostrum, doloribus culpa eum rerum voluptas, libero nulla, fugiat iure impedit minima nam ab perspiciatis quos perferendis doloremque nisi voluptatibus dolor.
+They store the energy your panels produce so you can use it at night or where the grid does not reach. We help you choose the capacity you need.

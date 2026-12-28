@@ -3,7 +3,7 @@ titulo: Electric Mobility
 slug: electric-mobility
 url: /en/electric-mobility
 traduccion: movilidad-electrica
-resumen: Instalación de cargador profesional
+resumen: We install electric vehicle chargers
 icono: /media/inicio/iconos-beneficios/ic-movilidad-electrica.png
 imagen: /media/servicios-imagenes/2026/movilidad-electrica.jpg
 galeria:
@@ -15,16 +15,14 @@ galeria:
 seo_titulo: Electric Mobility
 ---
 
-## Quick EDC
+## Fast charging
 
-Our fast charging stations offer ultra-fast recharges for your electric cars. Reduce charging time and maintain your mobility without interruptions.
+Stations that recharge your electric vehicle in less time, so you can get back on the road.
 
 ![](/media/servicios-imagenes/movilidad-electrica/imagen-de-whatsapp-2024-08-16-a-las-131052-845434c1.jpg)
 
-## EDC Slow
+## Slow charging
 
-Slow charging stations
-
-Trust our specialized team for the installation of electric vehicle chargers. From your home to your company, we guarantee efficient and sustainable charging for your electric vehicles.
+Chargers for your home or business, ideal for charging while the vehicle is parked.
 
 ![](/media/whatsapp-image-2023-12-18-at-132747.jpeg)

@@ -5,8 +5,8 @@ url: /suministros-de-equipos/controladores
 traduccion: drivers
 imagen: /media/servicios-imagenes/2026/controladores.jpg
 seo_titulo: Controladores
-seo_descripcion: Ofrecemos controladores de la mejor calidad y máxima eficiencia, diseñados para garantizar un registro exacto de la generación de energía en tus proyectos solares. Asegura el rendimiento y monitoreo óptimo de tus sistemas fotovoltaicos con nuestras soluciones confiables.
+seo_descripcion: Regulan la carga de las baterías y registran la energía que genera tu sistema solar. Así proteges los equipos y sabes cuánto produces.
 padre: suministros-de-equipos
 ---
 
-Ofrecemos controladores de la mejor calidad y máxima eficiencia, diseñados para garantizar un registro exacto de la generación de energía en tus proyectos solares. Asegura el rendimiento y monitoreo óptimo de tus sistemas fotovoltaicos con nuestras soluciones confiables.
+Regulan la carga de las baterías y registran la energía que genera tu sistema solar. Así proteges los equipos y sabes cuánto produces.

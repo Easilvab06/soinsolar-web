@@ -7,25 +7,25 @@ resumen: Soluciones que garantizan el rendimiento de las instalaciones
 icono: /media/inicio/iconos-beneficios/ic-servicio-diseno.png
 imagen: /media/servicios-imagenes/2026/diseno-interventoria-e-ingenieria.jpg
 seo_titulo: Diseño, Interventoría e Ingeniería
-seo_descripcion: Diseño, Interventoría e Ingeniería
+seo_descripcion: Diseñamos, medimos y verificamos sistemas solares e instalaciones eléctricas para que sean seguros y rindan bien.
 ---
 
-## Diseño de Estructuras para sistemas fotovoltaicos e instalaciones eléctricas
+## Diseño de estructuras
 
-Contamos con amplia experiencia y conocimiento en estructuras de sistemas fotovoltaicos, utilizando herramientas de simulación avanzadas para obtener resultados precisos del proyecto antes de su instalación. Garantizamos eficiencia energética y sostenibilidad en cada proyecto.
+Simulamos tu proyecto antes de instalarlo para saber cómo va a funcionar y diseñar la estructura adecuada.
 
-## Pruebas de mediciones eléctricas
+## Pruebas eléctricas
 
-Realizamos pruebas de mediciones eléctricas para asegurar el correcto funcionamiento de tus paneles solare:
+Comprobamos que tus paneles y cables funcionen bien:
 
--   **Pruebas de Curvas IV**: Evaluamos la relación corriente-voltaje de tus paneles para identificar posibles problemas y asegurar un rendimiento máximo.
--   **Pruebas de Termografía**: Utilizamos cámaras termográficas para detectar puntos calientes y fallos ocultos en el sistema, garantizando una operación segura y eficiente.
--   **Pruebas VLF y Aislamiento**: Realizamos pruebas de muy baja frecuencia (VLF) y verificamos el aislamiento eléctrico para prevenir fallos y prolongar la vida útil de los componentes.
+-   **Curvas IV:** muestran si cada panel rinde lo que debe.
+-   **Termografía:** detecta puntos calientes y fallas ocultas.
+-   **VLF y aislamiento:** revisan el estado de los cables para prevenir fallas.
 
-## Mediciones de Impedancia de Tierra: Garantiza la Seguridad y Eficiencia de tus Sistemas Eléctricos
+## Medición de puesta a tierra
 
-Las mediciones de impedancia de tierra son fundamentales para garantizar la seguridad y eficiencia de tus sistemas eléctricos. Ofrecemos evaluaciones precisas que aseguran la calidad de las conexiones a tierra, previniendo fallos eléctricos y proporcionando una protección efectiva contra descargas. Mantener una buena impedancia de tierra es clave para el funcionamiento óptimo de los sistemas eléctricos, ya que minimiza riesgos de accidentes y mejora la estabilidad y el rendimiento general de la instalación. Con nuestras mediciones especializadas, asegurarás un entorno eléctrico seguro, confiable y eficiente, promoviendo la sostenibilidad y la protección en tus instalaciones.
+Verificamos que la conexión a tierra proteja a las personas y a los equipos frente a descargas y fallas eléctricas.
 
-## Estudios Estructurales: Evaluación y Diseño para Sistemas Fotovoltaicos e Instalaciones Eléctricas
+## Estudios estructurales
 
-Realizamos estudios estructurales especializados para sistemas fotovoltaicos e instalaciones eléctricas. Evaluamos la resistencia y estabilidad de las estructuras donde se montan los paneles solares, así como la capacidad de carga de las instalaciones eléctricas. Nuestro objetivo es garantizar que todos los componentes se integren de manera segura y eficiente, cumpliendo con las normativas y asegurando un rendimiento óptimo. Con nuestros estudios, te ofrecemos un diseño robusto y seguro, maximizando la durabilidad y funcionalidad de tu sistema.
+Evaluamos si la cubierta o estructura soporta el peso de los paneles y cumple la normativa.

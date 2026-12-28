@@ -1,28 +1,24 @@
 ---
-titulo: Hidrogeno Verde
+titulo: Hidrógeno verde
 slug: instalacion-energias-renovables
 url: /energias-renovables/instalacion-energias-renovables
 traduccion: renewable-energy-installation
 imagen: /media/servicios-imagenes/2026/instalacion-energias-renovables.jpg
-seo_titulo: Hidrogeno Verde
+seo_titulo: Hidrógeno verde
+seo_descripcion: Qué es el hidrógeno verde, cómo se produce con energía renovable y para qué sirve.
 padre: energias-renovables
 ---
 
-## ~¡Todo lo que tienes que saber!~
+## ¿Qué es?
 
-## Beneficios tributarios
+Es hidrógeno que se obtiene al separar el agua en hidrógeno y oxígeno con electricidad de fuentes renovables, como el sol o el viento.
 
-Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt oreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.
+## ¿Para qué sirve?
 
--   Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore fdgeu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim.
--   Qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla facilisi.
--   Qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla facilisi.
--   Qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla facilisi.
+-   **Guardar energía** renovable para usarla después.
+-   **Mover vehículos** de carga y transporte.
+-   **Reemplazar combustibles fósiles** en la industria.
 
-## Financiación
+## ¿Te interesa?
 
-Anim pariatur cliche reprehenderit, enim eiusmod high life accusamus terry richardson ad squid. 3 wolf moon officia aute, non cupidatat skateboard dolor brunch. Food truck quinoa nesciunt laborum eiusmod. Brunch 3 wolf moon tempor, sunt aliqua put a bird on it squid single-origin coffee nulla assumenda shoreditch et. Nihil anim keffiyeh helvetica, craft beer labore wes anderson cred nesciunt sapiente ea proident. Ad vegan excepteur butcher vice lomo. Leggings occaecat craft beer farm-to-table, raw denim aesthetic synth nesciunt you probably haven't heard of them accusamus labore sustainable VHS.1
-
-## Certificación
-
-Body Text
+Cuéntanos tu proyecto y te orientamos.

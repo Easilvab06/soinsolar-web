@@ -5,8 +5,8 @@ url: /diseno-interventoria-e-ingenieria/disenos-electricos
 traduccion: electrical-designs
 imagen: /media/servicios-imagenes/2026/disenos-electricos.jpg
 seo_titulo: Diseños eléctricos
-seo_descripcion: Diseños eléctricos
+seo_descripcion: Definimos dónde van los cables, conexiones y tableros de tu sistema solar para que sea seguro, eficiente y adecuado a tu proyecto.
 padre: diseno-interventoria-e-ingenieria
 ---
 
-Ofrecemos un servicio profesional de **diseño eléctrico** para sistemas solares, enfocado en la correcta distribución y ubicación de **cables, conexiones y tableros eléctricos**. Nuestro equipo de expertos realiza un análisis detallado para garantizar un diseño eficiente, seguro y adaptado a las necesidades específicas de cada proyecto.
+Definimos dónde van los **cables, conexiones y tableros** de tu sistema solar para que sea seguro, eficiente y adecuado a tu proyecto.

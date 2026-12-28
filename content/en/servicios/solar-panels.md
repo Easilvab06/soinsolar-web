@@ -5,7 +5,8 @@ url: /en/equipment-supplies/solar-panels
 traduccion: paneles-solares
 imagen: /media/servicios-imagenes/2026/paneles-solares.jpg
 seo_titulo: Solar panels
+seo_descripcion: They turn sunlight into electricity. We offer high-power panels so your project generates more and is more profitable.
 padre: en/equipment-supplies
 ---
 
-Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestias nostrum, doloribus culpa eum rerum voluptas, libero nulla, fugiat iure impedit minima nam ab perspiciatis quos perferendis doloremque nisi voluptatibus dolor.
+They turn sunlight into electricity. We offer high-power panels so your project generates more and is more profitable.

@@ -5,10 +5,8 @@ url: /en/services/solar-en
 traduccion: solar
 imagen: /media/servicios-imagenes/2026/solar.jpg
 seo_titulo: Solar energy
-seo_descripcion: Quote your energy generation project quickly and easily. energy and discover the benefits we have for you
+seo_descripcion: We install solar panels so you can produce your own energy, pay less on your bill and care for the environment. We design each system around your consumption.
 padre: en/services
 ---
 
-## **Description**
-
-Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure
+We install solar panels so you can produce your own energy, pay less on your bill and care for the environment. We design each system around your consumption.

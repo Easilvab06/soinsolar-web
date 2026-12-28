@@ -5,8 +5,8 @@ url: /servicios/eolicos
 traduccion: wind
 imagen: /media/servicios-imagenes/2026/eolicos.jpg
 seo_titulo: Eólicos
-seo_descripcion: Los sistemas eólicos son instalaciones diseñadas para aprovechar la energía del viento y convertirla en electricidad.
+seo_descripcion: Aprovechan la fuerza del viento para producir electricidad limpia. Son una alternativa para lugares con buen viento y pueden complementar un sistema solar.
 padre: servicios
 ---
 
-Los sistemas eólicos son soluciones innovadoras diseñadas para captar la energía del viento y transformarla en electricidad limpia y sostenible. Estas instalaciones son clave en la transición hacia energías renovables, ofreciendo una alternativa eficiente y respetuosa con el medio ambiente para reducir costos y promover la sostenibilidad energética.
+Aprovechan la fuerza del viento para producir electricidad limpia. Son una alternativa para lugares con buen viento y pueden complementar un sistema solar.

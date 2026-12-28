@@ -9,4 +9,6 @@ seo_titulo: Digital Solar Projects Portfolio | SoinSolar
 seo_descripcion: Explore SoinSolar's digital portfolio and discover our solar energy projects, photovoltaic technologies, sustainable solutions, and success stories in energy efficiency.
 ---
 
-Soinsolar presents its digital portfolio, a space designed to showcase photovoltaic projects, renewable energy solutions, and innovative technologies that create a positive impact for homes, businesses, and industries. Learn how we drive the energy transition through efficient, sustainable, and customized solar installations.
+Explore our solar projects in homes, businesses and industries, and the technology we use in them.
+
+[View the portfolio](https://portafolio.soinsolar.com/)

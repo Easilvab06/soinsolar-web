@@ -1,11 +1,12 @@
 ---
-titulo: Drivers
+titulo: Controllers
 slug: drivers
 url: /en/equipment-supplies/drivers
 traduccion: controladores
 imagen: /media/servicios-imagenes/2026/controladores.jpg
-seo_titulo: Drivers
+seo_titulo: Controllers
+seo_descripcion: They regulate battery charging and record the energy your solar system generates. This protects your equipment and shows you how much you produce.
 padre: en/equipment-supplies
 ---
 
-Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestias nostrum, doloribus culpa eum rerum voluptas, libero nulla, fugiat iure impedit minima nam ab perspiciatis quos perferendis doloremque nisi voluptatibus dolor.
+They regulate battery charging and record the energy your solar system generates. This protects your equipment and shows you how much you produce.

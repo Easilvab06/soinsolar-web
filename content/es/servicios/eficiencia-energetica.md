@@ -9,10 +9,10 @@ imagen: /media/servicios-imagenes/2026/eficiencia-energetica.jpg
 seo_titulo: Eficiencia Energética
 ---
 
-## Disminuye y optimiza tu consumo de energía
+## Gasta menos energía
 
-Aprovecha nuestras soluciones integrales de eficiencia energética para reducir y optimizar el uso de energía en tu empresa. Implementamos tecnologías de vanguardia y estrategias personalizadas que no solo disminuyen tus costos operativos, sino que también promueven la sostenibilidad y el uso de energías renovables.
+Encontramos dónde se va la energía de tu casa o empresa y aplicamos soluciones a tu medida para bajar el consumo y los costos.
 
-## Consultorias y auditorías
+## Consultorías y auditorías
 
-Ofrecemos servicios especializados de consultoría y auditoría energética para identificar oportunidades de mejora en la eficiencia energética de tus instalaciones. Nuestros expertos en sostenibilidad empresarial te guiarán en cada paso, desde el diagnóstico inicial hasta la implementación de soluciones efectivas, asegurando el máximo rendimiento y ahorro energético.
+Te acompañamos desde el diagnóstico hasta la puesta en marcha de las mejoras.

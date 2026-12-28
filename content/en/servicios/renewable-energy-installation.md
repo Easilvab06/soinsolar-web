@@ -1,11 +1,24 @@
 ---
-titulo: Green Hydrogen
+titulo: Green hydrogen
 slug: renewable-energy-installation
 url: /en/renewable-energy/renewable-energy-installation
 traduccion: instalacion-energias-renovables
 imagen: /media/servicios-imagenes/2026/instalacion-energias-renovables.jpg
-seo_titulo: Green Hydrogen
+seo_titulo: Green hydrogen
+seo_descripcion: What green hydrogen is, how it is produced with renewable energy and what it is used for.
 padre: en/renewable-energy
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit
+## What is it?
+
+It is hydrogen obtained by splitting water into hydrogen and oxygen with electricity from renewable sources, such as the sun or the wind.
+
+## What is it for?
+
+-   **Storing** renewable energy for later use.
+-   **Powering** freight and transport vehicles.
+-   **Replacing fossil fuels** in industry.
+
+## Interested?
+
+Tell us about your project and we will guide you.

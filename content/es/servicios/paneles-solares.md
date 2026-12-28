@@ -5,8 +5,8 @@ url: /suministros-de-equipos/paneles-solares
 traduccion: solar-panels
 imagen: /media/servicios-imagenes/2026/paneles-solares.jpg
 seo_titulo: Paneles solares
-seo_descripcion: Contamos con paneles solares de excelente calidad y alta potencia de generación, diseñados para garantizar un rendimiento óptimo y una gran rentabilidad. Aumenta la eficiencia de tus proyectos solares con nuestras soluciones confiables y sostenibles.
+seo_descripcion: Convierten la luz del sol en electricidad. Ofrecemos paneles de alta potencia para que tu proyecto genere más y sea más rentable.
 padre: suministros-de-equipos
 ---
 
-Contamos con paneles solares de excelente calidad y alta potencia de generación, diseñados para garantizar un rendimiento óptimo y una gran rentabilidad. Aumenta la eficiencia de tus proyectos solares con nuestras soluciones confiables y sostenibles.
+Convierten la luz del sol en electricidad. Ofrecemos paneles de alta potencia para que tu proyecto genere más y sea más rentable.

@@ -5,8 +5,11 @@ url: /servicios/iluminacion
 traduccion: solar-lighting
 imagen: /media/servicios-imagenes/2026/iluminacion.jpg
 seo_titulo: Iluminación Solar
-seo_descripcion: Lámparas de iluminación solar
+seo_descripcion: Iluminación que funciona con el sol, sin gasto en la factura de energía.
 padre: servicios
 ---
 
-Ofrecemos soluciones de iluminación solar adaptadas a las necesidades de cada cliente. Nuestras opciones incluyen luminarias solares integradas, que combinan panel solar, batería y lámpara en un solo diseño práctico y eficiente, así como luminarias solares personalizadas, ideales para ajustarse perfectamente a cualquier espacio. Con estas alternativas, garantizamos autonomía energética, ahorro en consumo eléctrico y un compromiso con la sostenibilidad ambiental.
+Iluminación que funciona con el sol, sin gasto en la factura de energía.
+
+-   **Luminarias integradas:** panel, batería y lámpara en un solo equipo.
+-   **Luminarias personalizadas:** diseñadas para tu espacio.

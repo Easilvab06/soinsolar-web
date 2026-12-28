@@ -1,12 +1,12 @@
 ---
-titulo: Thermal
+titulo: Solar water heaters
 slug: thermal
 url: /en/services/thermal
 traduccion: termicos
 imagen: /media/servicios-imagenes/2026/termicos.jpg
-seo_titulo: Thermal
-seo_descripcion: A solar water heater (SWC) is a system that uses solar energy exclusively to heat water, without the need for gas or electricity.
+seo_titulo: Solar water heaters
+seo_descripcion: They heat water using only the energy of the sun, with no gas or electricity. This lowers your expenses and cares for the environment.
 padre: en/services
 ---
 
-A solar water heater (SWC) is an efficient and sustainable solution that exclusively uses solar energy to heat water, eliminating the need for gas or electricity. This system is ideal for reducing energy costs and contributing to the care of the environment, taking advantage of a clean and inexhaustible source of energy.
+They heat water using only the energy of the sun, with no gas or electricity. This lowers your expenses and cares for the environment.

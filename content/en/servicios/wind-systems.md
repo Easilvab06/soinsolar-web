@@ -5,8 +5,8 @@ url: /en/maintenance/wind-systems
 traduccion: sistemas-eolicos
 imagen: /media/servicios-imagenes/2026/sistemas-eolicos.jpg
 seo_titulo: Wind systems
-seo_descripcion: Wind systems
+seo_descripcion: We inspect, adjust and clean your wind turbines to prevent failures and extend their life.
 padre: en/maintenance
 ---
 
-Wind systems are innovative solutions designed to capture wind energy and transform it into clean, sustainable electricity. These facilities are key in the transition to renewable energies, offering an efficient and environmentally friendly alternative to reduce costs and promote energy sustainability.
+We inspect, adjust and clean your wind turbines to prevent failures and extend their life.

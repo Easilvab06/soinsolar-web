@@ -1,12 +1,12 @@
 ---
-titulo: Instalaciones eléctrica
+titulo: Instalaciones eléctricas
 slug: instalaciones-electrica-mantenimiento
 url: /mantenimiento/instalaciones-electrica-mantenimiento
 traduccion: electrical-installations-mantenimiento
 imagen: /media/servicios-imagenes/2026/instalaciones-electrica-mantenimiento.jpg
-seo_titulo: Instalaciones eléctrica
-seo_descripcion: Instalaciones eléctrica
+seo_titulo: Instalaciones eléctricas
+seo_descripcion: Revisamos y mantenemos tus instalaciones eléctricas para que funcionen bien, gasten menos y sean seguras.
 padre: mantenimiento
 ---
 
-Ofrecemos servicios de mantenimiento para tus instalaciones eléctricas, garantizando mayor eficiencia energética y seguridad en tus edificaciones. Asegura el correcto funcionamiento de tus sistemas con nuestras soluciones confiables.
+Revisamos y mantenemos tus instalaciones eléctricas para que funcionen bien, gasten menos y sean seguras.

@@ -9,12 +9,12 @@ imagen: /media/servicios-imagenes/2026/visitas-tecnicas.jpg
 seo_titulo: Visitas Técnicas
 ---
 
-## Viabilidad de proyectos
+## Viabilidad del proyecto
 
-Nuestro servicio está respaldado por los mejores profesionales en eficiencia energética. Realizamos un análisis exhaustivo del inmueble, que incluye un estudio detallado de las instalaciones eléctricas y una estimación precisa del costo del proyecto.
+Visitamos tu inmueble, revisamos las instalaciones eléctricas y estimamos el costo del proyecto.
 
 [Saber más](https://wa.me/573163799455)
 
-## Elaboración de informes
+## Informe
 
-Gracias a nuestro informe detallado, podrás conocer completamente si tus proyectos son viables para tu empresa o tu hogar. Te daremos toda la información que necesitas para tomar decisiones informadas y asegurarte de que tus proyectos sean efectivos y rentables.
+Te entregamos un informe claro para que sepas si tu proyecto es viable y puedas decidir con tranquilidad.

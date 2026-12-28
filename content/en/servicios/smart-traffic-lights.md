@@ -5,8 +5,8 @@ url: /en/renewable-inventions/smart-traffic-lights
 traduccion: semaforos-inteligentes
 imagen: /media/servicios-imagenes/2026/semaforos-inteligentes.jpg
 seo_titulo: Smart traffic lights
-seo_descripcion: Smart traffic lights
+seo_descripcion: Traffic lights that run on solar energy, with backup batteries so they stay on. Their sensors adjust the timing to the traffic.
 padre: en/renewable-inventions
 ---
 
-Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestias nostrum, doloribus culpa eum rerum voluptas, libero nulla, fugiat iure impedit minima nam ab perspiciatis quos perferendis doloremque nisi voluptatibus dolor.
+Traffic lights that run on solar energy, with backup batteries so they stay on. Their sensors adjust the timing to the traffic.
