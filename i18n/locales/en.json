@@ -294,5 +294,97 @@
     "rojaT": "Heavy soiling, with water",
     "fuente": "Photos and technical data:",
     "campo": "Our team in the field"
+  },
+  "movilidad": {
+    "titulo": "The journey starts while you sleep",
+    "poema": [
+      "You arrive, plug in and rest.",
+      "Energy travels quietly along the cable, and by morning your car is ready to go.",
+      "And if that energy is born on your roof, the sun rides with you too."
+    ],
+    "vitrina": "Chargers we have installed",
+    "vitrinaT": "Swipe the photos or drag the plug along the cable.",
+    "filtrar": "Filter photos",
+    "filtros": {
+      "todas": "All",
+      "pared": "Wall-mounted",
+      "portatil": "Portable",
+      "parqueadero": "In parking garages",
+      "negocio": "At businesses",
+      "obra": "During installation"
+    },
+    "recorrer": "Browse the photos",
+    "fotos": {
+      "carro-conectado": "The car charges in the garage, next to the living room",
+      "evinka-cerca": "Evinka charger with a screen and a connector holder",
+      "volvo-parqueadero": "Volvo charger on a parking garage column",
+      "conexion-juicebox": "Wiring a JuiceBox charger",
+      "carga-aqui": "Charging point for a dealership's customers",
+      "celsia-entrada": "Celsia charger by the entrance, outdoors",
+      "portatil-pantalla": "Portable charger with a screen, on its own outlet",
+      "tecnico-soporte": "Installing the connector holder",
+      "enel-x-ladrillo": "Enel X charger on a brick wall",
+      "celsia-luz-verde": "Celsia charger switched on, with its protection box",
+      "parqueadero-edificio": "Charger in a building's parking garage",
+      "pared-jardin": "Celsia charger on an outside wall",
+      "centro-revision": "Charger at a vehicle inspection center",
+      "evinka-tablero": "Evinka charger next to the electrical panel",
+      "tablero-azul": "Work on a parking garage's electrical panel",
+      "portatil-toma": "Protected outlet for a portable charger",
+      "celsia-medidor": "Celsia charger with its own meter",
+      "muro-celsia": "Charging point at a Celsia site",
+      "celsia-fachada": "Celsia charger on a facade",
+      "ajuste-juicebox": "Final adjustments on a JuiceBox charger"
+    },
+    "calculo": "How long does it take to charge?",
+    "calculoT": "Choose a charger and move the plugs.",
+    "cargador": "Charger type",
+    "cargadores": {
+      "portatil": "Portable",
+      "pared": "Wall-mounted",
+      "rapida": "Fast charging"
+    },
+    "cargadoresT": {
+      "portatil": "Plugs into an outlet installed for it. It travels in your trunk.",
+      "pared": "For your home or business. It charges while the car is parked.",
+      "rapida": "Recharges in less time, so you can get back on the road."
+    },
+    "llegas": "You arrive with",
+    "bateria": "Your car's battery",
+    "hasta": "Charge up to {n}%",
+    "frase": "Plug it in at {inicio} and it is ready at {fin}{dia}.",
+    "dias": [
+      "",
+      " the next day",
+      " two days later"
+    ],
+    "nota": "This is an estimate at {kw} kW with 10% losses. The actual time depends on your car and your electrical installation.",
+    "notaRapida": "We calculate up to 80% because fast charging slows down after that.",
+    "pedir": "Get a quote for this charger",
+    "mensaje": "Hello, I would like a quote for an electric vehicle charger. Type: {tipo}.",
+    "partes": "The path of the energy",
+    "partesT": "Tap each point and follow it from the meter to the car.",
+    "partesFoto": "Charger installed on a brick wall, with the meter box open",
+    "paso": {
+      "medidor": "Meter",
+      "tubo": "Conduit",
+      "tablero": "Protection",
+      "cargador": "Charger",
+      "conector": "Connector"
+    },
+    "pasoT": {
+      "medidor": "Energy comes in here. The first step is checking that the supply can handle the charger.",
+      "tubo": "The cable runs up inside a metal conduit that protects it from knocks.",
+      "tablero": "If there is an overload or a leak, these breakers cut the current.",
+      "cargador": "It communicates with the car and delivers the energy. The green light shows that it is on.",
+      "conector": "The only part you touch every day. It must be compatible with your car's inlet."
+    },
+    "antes": "The same wall, before and after",
+    "antesT": "Drag the plug to see the result.",
+    "antesMover": "Compare before and after",
+    "antesFoto": "A technician opens the wall with a drill to run the wiring",
+    "despuesFoto": "The JuiceBox charger installed on the same wall, with its cable coiled",
+    "antesE": "Before",
+    "despuesE": "After"
   }
 }

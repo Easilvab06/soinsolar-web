@@ -294,5 +294,97 @@
     "rojaT": "Suciedad pesada, con agua",
     "fuente": "Fotos y datos técnicos:",
     "campo": "Nuestro equipo en campo"
+  },
+  "movilidad": {
+    "titulo": "El viaje empieza mientras duermes",
+    "poema": [
+      "Llegas, conectas y descansas.",
+      "La energía recorre el cable en silencio, y en la mañana tu carro ya está listo para salir.",
+      "Y si esa energía nace en tu techo, el sol también viaja contigo."
+    ],
+    "vitrina": "Cargadores que hemos instalado",
+    "vitrinaT": "Desliza las fotos o arrastra el enchufe por el cable.",
+    "filtrar": "Filtrar fotos",
+    "filtros": {
+      "todas": "Todas",
+      "pared": "De pared",
+      "portatil": "Portátiles",
+      "parqueadero": "En parqueaderos",
+      "negocio": "En negocios",
+      "obra": "Durante la obra"
+    },
+    "recorrer": "Recorrer las fotos",
+    "fotos": {
+      "carro-conectado": "El carro se carga en el garaje, al lado de la sala",
+      "evinka-cerca": "Cargador Evinka con pantalla y soporte para el conector",
+      "volvo-parqueadero": "Cargador Volvo en la columna de un parqueadero",
+      "conexion-juicebox": "Conexión de un cargador JuiceBox",
+      "carga-aqui": "Punto de carga para los clientes de un concesionario",
+      "celsia-entrada": "Cargador Celsia a la entrada, al aire libre",
+      "portatil-pantalla": "Cargador portátil con pantalla, en su propia toma",
+      "tecnico-soporte": "Instalación del soporte para el conector",
+      "enel-x-ladrillo": "Cargador Enel X sobre muro de ladrillo",
+      "celsia-luz-verde": "Cargador Celsia encendido, con su caja de protecciones",
+      "parqueadero-edificio": "Cargador en el parqueadero de un edificio",
+      "pared-jardin": "Cargador Celsia en una pared exterior",
+      "centro-revision": "Cargador en un centro de revisión vehicular",
+      "evinka-tablero": "Cargador Evinka junto al tablero eléctrico",
+      "tablero-azul": "Trabajo en el tablero de un parqueadero",
+      "portatil-toma": "Toma con protecciones para un cargador portátil",
+      "celsia-medidor": "Cargador Celsia con su propio medidor",
+      "muro-celsia": "Punto de carga en una sede de Celsia",
+      "celsia-fachada": "Cargador Celsia en una fachada",
+      "ajuste-juicebox": "Ajuste final de un cargador JuiceBox"
+    },
+    "calculo": "¿Cuánto tarda en cargar?",
+    "calculoT": "Elige un cargador y mueve los enchufes.",
+    "cargador": "Tipo de cargador",
+    "cargadores": {
+      "portatil": "Portátil",
+      "pared": "De pared",
+      "rapida": "Carga rápida"
+    },
+    "cargadoresT": {
+      "portatil": "Se conecta a una toma instalada para él. Lo llevas en el baúl.",
+      "pared": "Para tu casa o empresa. Carga mientras el carro está estacionado.",
+      "rapida": "Recarga en menos tiempo, para seguir el camino."
+    },
+    "llegas": "Llegas con",
+    "bateria": "Batería de tu carro",
+    "hasta": "Carga hasta el {n} %",
+    "frase": "Si lo conectas a las {inicio}, está listo a las {fin}{dia}.",
+    "dias": [
+      "",
+      " del día siguiente",
+      " dos días después"
+    ],
+    "nota": "Es una estimación con {kw} kW y 10 % de pérdidas. El tiempo real depende de tu carro y de tu instalación eléctrica.",
+    "notaRapida": "Calculamos hasta el 80 % porque después la carga rápida baja su velocidad.",
+    "pedir": "Cotizar este cargador",
+    "mensaje": "Hola, quiero cotizar un cargador para mi vehículo eléctrico. Tipo: {tipo}.",
+    "partes": "El camino de la energía",
+    "partesT": "Toca cada punto y síguela desde el medidor hasta el carro.",
+    "partesFoto": "Instalación de un cargador en una pared de ladrillo, con el medidor abierto",
+    "paso": {
+      "medidor": "Medidor",
+      "tubo": "Tubería",
+      "tablero": "Protecciones",
+      "cargador": "Cargador",
+      "conector": "Conector"
+    },
+    "pasoT": {
+      "medidor": "Por aquí entra la energía. Lo primero es revisar que la acometida soporte el cargador.",
+      "tubo": "El cable sube dentro de un tubo metálico que lo protege de los golpes.",
+      "tablero": "Si hay una sobrecarga o una fuga, estos interruptores cortan la corriente.",
+      "cargador": "Se comunica con el carro y le entrega la energía. La luz verde muestra que está encendido.",
+      "conector": "Es lo único que tocas cada día. Debe ser compatible con la entrada de tu carro."
+    },
+    "antes": "La misma pared, antes y después",
+    "antesT": "Arrastra el enchufe para ver cómo quedó.",
+    "antesMover": "Comparar antes y después",
+    "antesFoto": "Un técnico abre la pared con un taladro para pasar el cableado",
+    "despuesFoto": "El cargador JuiceBox instalado en la misma pared, con el cable enrollado",
+    "antesE": "Antes",
+    "despuesE": "Después"
   }
 }

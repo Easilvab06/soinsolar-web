@@ -79,6 +79,7 @@ En inglés: `content/en/noticias/`, con `url: /en/blog/...`.
 | Menú, botones, portada, formulario | `i18n/locales/es.json` y `en.json` |
 | Misión, visión y valores | `content/es/nosotros.yml` y `content/en/nosotros.yml` |
 | Equipo | `content/es/equipo.yml` |
+| Fotos y paneles de movilidad eléctrica | `app/components/movilidad/`; los textos, en `movilidad` dentro de `i18n/locales/` |
 | Clientes | `content/clientes.yml` |
 | Teléfonos por zona y WhatsApp | `app/utils/contacto.ts` |
 | Proyectos destacados de la portada | `app/components/ProyectosEscala.vue` |

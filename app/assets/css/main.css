@@ -94,3 +94,15 @@
 @keyframes levantar { from { transform: perspective(70rem) rotateX(24deg) scale(0.9); } to { transform: none; } }
 @keyframes amanecer { from { translate: 0 60%; opacity: 0; } to { translate: 0 0; opacity: 1; } }
 @keyframes centro { 0%, 100% { scale: 0.88; opacity: 0.55; } 45%, 55% { scale: 1; opacity: 1; } }
+
+/* Control deslizante de movilidad eléctrica: un enchufe que corre por su cable. */
+@layer components {
+  .enchufe, .cable { --enchufe: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 44'%3E%3Cg fill='%231f2b4e' stroke='%23fff' stroke-width='2.5'%3E%3Crect x='46' y='11' width='16' height='7' rx='2.5'/%3E%3Crect x='46' y='26' width='16' height='7' rx='2.5'/%3E%3C/g%3E%3Cpath d='M2 17h8c3 0 4-13 12-13h22a5 5 0 0 1 5 5v26a5 5 0 0 1-5 5H22c-8 0-9-13-12-13H2z' fill='%23ebbd18' stroke='%23fff' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M34 11 26 24h7l-2 9 9-13h-7z' fill='%231f2b4e'/%3E%3C/svg%3E"); }
+  .enchufe { background: var(--enchufe) center / contain no-repeat; }
+  .cable { appearance: none; display: block; width: 100%; height: 2.75rem; background: none; cursor: grab; touch-action: pan-y; --hilo: linear-gradient(90deg, var(--color-sol) calc(var(--p) * (100% - 4rem) + 1rem), #8794b3 0); }
+  .cable:active { cursor: grabbing; }
+  .cable::-webkit-slider-runnable-track { height: 2.75rem; background: var(--hilo) center / 100% 0.5rem no-repeat; border-radius: 99px; }
+  .cable::-moz-range-track { height: 0.5rem; background: var(--hilo); border-radius: 99px; }
+  .cable::-webkit-slider-thumb { appearance: none; width: 4rem; height: 2.75rem; background: var(--enchufe) center / contain no-repeat; }
+  .cable::-moz-range-thumb { width: 4rem; height: 2.75rem; border: 0; border-radius: 0; background: var(--enchufe) center / contain no-repeat; }
+}

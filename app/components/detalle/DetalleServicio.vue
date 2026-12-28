@@ -10,12 +10,15 @@ const padre = computed(() => (doc.padre ? data.value?.find((s) => !s.padre && ra
 const hijos = computed(() => (data.value ?? []).filter((s) => s.padre && s.url !== doc.url && raiz(s.padre) === (doc.padre ? raiz(doc.padre) : propio.value)))
 // La página de mantenimiento presenta el robot de limpieza.
 const conRobot = ['mantenimiento', 'maintenance'].includes(doc.slug)
+// Movilidad eléctrica tiene sus propios paneles interactivos.
+const conCargadores = ['movilidad-electrica', 'electric-mobility'].includes(doc.slug)
 useDatos({ '@type': 'Service', name: doc.titulo, description: doc.seo_descripcion ?? doc.resumen, url: SITIO + doc.url, image: doc.imagen ? SITIO + doc.imagen : undefined, areaServed: { '@type': 'Country', name: 'Colombia' }, provider: { '@id': `${SITIO}/#organizacion` } })
 </script>
 
 <template>
   <article>
     <CabeceraPagina :titulo="doc.titulo" :foto="doc.imagen ?? doc.galeria?.[0]" :hora="9.5" :bajada="doc.resumen" :migas="[{ texto: t('nav.servicios'), a: localePath('servicios') }, ...(padre ? [{ texto: padre.titulo, a: padre.url }] : [])]"><a href="#cotizar" class="boton">{{ t('cta.cotizar') }}</a></CabeceraPagina>
+    <MovilidadElectrica v-if="conCargadores" />
     <div class="marco cuerpo">
       <div class="dos">
         <ContentRenderer :value="doc" class="prosa" />
