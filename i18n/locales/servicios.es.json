@@ -1,0 +1,395 @@
+{
+  "guia": {
+    "sirve": "Te sirve si…",
+    "pasos": "Así trabajamos",
+    "palabras": "Palabras que vas a ver"
+  },
+  "intro": {
+    "energias": {
+      "titulo": "Tu techo puede pagar la luz",
+      "lineas": [
+        "Cada mañana el sol llega a tu techo y se va sin que lo uses.",
+        "Con paneles, esa energía prende tu casa o mueve tu empresa, y la factura baja.",
+        "Diseñamos el sistema, lo instalamos y te acompañamos en los trámites."
+      ]
+    },
+    "instalaciones": {
+      "titulo": "Lo que no se ve también importa",
+      "lineas": [
+        "Detrás de cada pared hay cables que trabajan todo el día.",
+        "Los instalamos, los revisamos y encontramos las fallas antes de que se sientan.",
+        "Desde la subestación de una industria hasta la toma de tu cocina."
+      ]
+    },
+    "eficiencia": {
+      "titulo": "La energía más barata es la que no gastas",
+      "lineas": [
+        "Antes de producir más, conviene saber en qué se va lo que ya pagas.",
+        "Medimos, encontramos el desperdicio y te decimos qué cambiar primero.",
+        "Te acompañamos desde el diagnóstico hasta que la mejora está funcionando."
+      ]
+    },
+    "visitas": {
+      "titulo": "Primero vamos y miramos",
+      "lineas": [
+        "Ningún techo es igual a otro.",
+        "Por eso visitamos tu inmueble, estudiamos las instalaciones eléctricas y estimamos el costo del proyecto.",
+        "Con el informe en la mano, decides con tranquilidad."
+      ]
+    },
+    "diseno": {
+      "titulo": "Lo probamos antes de confiar",
+      "lineas": [
+        "Simulamos tu proyecto antes de instalar la primera estructura.",
+        "Después medimos: curvas IV, termografía, aislamiento y puesta a tierra.",
+        "Una falla que se encuentra a tiempo no se convierte en un daño."
+      ]
+    },
+    "suministros": {
+      "titulo": "Equipos que duran años al sol",
+      "lineas": [
+        "Un sistema solar pasa toda su vida a la intemperie.",
+        "Por eso elegimos paneles, inversores, baterías y material eléctrico de marcas reconocidas.",
+        "Y te ayudamos a escoger lo que de verdad necesitas."
+      ]
+    },
+    "invenciones": {
+      "titulo": "Energía solar que la gente puede tocar",
+      "lineas": [
+        "Un árbol que da sombra, luz y carga para el celular.",
+        "Una estación en el parque que funciona sin conectarse a la red.",
+        "Si tu espacio necesita algo que no existe, lo diseñamos."
+      ]
+    }
+  },
+  "techo": {
+    "titulo": "¿Cuántos paneles necesitas?",
+    "bajada": "Arrastra el sol hasta tu consumo y mira cómo se llena el techo.",
+    "consumo": "Consumo al mes",
+    "ayuda": "Lo encuentras en tu factura, en kWh.",
+    "ciudad": "Ciudad más cercana",
+    "paneles": "panel | paneles",
+    "potencia": "de potencia",
+    "area": "de techo",
+    "genera": "al mes, en promedio",
+    "casa": "una casa",
+    "negocio": "un negocio",
+    "empresa": "una empresa",
+    "dibujo": "Techo de {lugar} con {n} paneles",
+    "pedir": "Cotizar este sistema",
+    "mensaje": "Hola, quiero cotizar un sistema solar. Consumo {kwh} kWh al mes, cerca de {ciudad}. La calculadora estima {n} paneles.",
+    "nota": "Es una estimación con paneles de {w} W y 20 % de pérdidas. {ciudad} recibe {sol} horas de sol pleno al día en promedio. La cantidad final depende de tu techo y sale de la visita técnica. Radiación:"
+  },
+  "dia": {
+    "titulo": "Un día con energía solar",
+    "bajada": "Elige un sistema y mueve el sol para ver a dónde va la energía a cada hora.",
+    "tipos": "Tipo de sistema",
+    "red": "Conectado a la red",
+    "redT": "Lo que sobra sale a la red. De noche, la usas.",
+    "autonomo": "Autónomo",
+    "autonomoT": "Funciona con baterías, donde no llega la red.",
+    "hibrido": "Híbrido",
+    "hibridoT": "Tiene baterías y también está conectado a la red.",
+    "dPaneles": "Paneles",
+    "dCasa": "Tu casa usa",
+    "dBateria": "A la batería",
+    "dBateriaDa": "De la batería",
+    "dRed": "A la red",
+    "dRedDa": "De la red",
+    "no": "No tiene",
+    "sol": "Tus paneles entregan {kw}.",
+    "sinSol": "No hay sol y los paneles descansan.",
+    "carga": "Lo que tu casa no usa carga la batería.",
+    "descarga": "La batería cubre lo que falta.",
+    "llena": "La batería está llena, así que los paneles producen solo lo que tu casa usa.",
+    "llenaRed": "La batería está llena.",
+    "vende": "Lo que sobra sale a la red.",
+    "compra": "La red cubre lo que falta.",
+    "hora": "Hora del día",
+    "correr": "Ver el día completo",
+    "pausar": "Pausar",
+    "redV": "Ver proyectos conectados a la red",
+    "autonomoV": "Ver proyectos autónomos",
+    "hibridoV": "Ver proyectos híbridos",
+    "nota": "Es un ejemplo de un día despejado, con 4,5 kW de paneles y una batería de 12 kWh. Tu casa y tu clima cambian los valores."
+  },
+  "pago": {
+    "titulo": "Tres formas de pagarlo",
+    "pone": "Quién compra el sistema",
+    "pagas": "Qué pagas tú",
+    "inicial": "Inversión inicial",
+    "compra": {
+      "titulo": "Compra directa",
+      "pone": "Tú, con tu propio capital",
+      "pagas": "El sistema. La energía que genera ya es tuya",
+      "inicial": "Sí"
+    },
+    "credito": {
+      "titulo": "Crédito",
+      "pone": "Un banco o una fintech lo financia",
+      "pagas": "Una cuota mensual durante el plazo acordado",
+      "inicial": "No"
+    },
+    "ppa": {
+      "titulo": "PPA",
+      "pone": "Un inversionista",
+      "pagas": "Solo la energía que el sistema genera",
+      "inicial": "No"
+    }
+  },
+  "tablero": {
+    "titulo": "¿Por qué se baja el breaker?",
+    "bajada": "Prende los equipos de esta casa. El breaker aguanta 20 amperios y corta la corriente si le pides más.",
+    "modo": "Cómo está hecha la instalación",
+    "uno": "Todo en un circuito",
+    "varios": "Carga repartida",
+    "normal": "Todo va por el mismo cable. Prende algo más y mira cuánto aguanta.",
+    "bien": "Cada zona tiene su propio circuito. Puedes prender todo y ninguno se pasa de 20 amperios.",
+    "pasado": "El cable se está calentando. El breaker va a cortar.",
+    "cayo": "Se bajó: pedías {a} amperios. El breaker evitó que el cable se recalentara. Apaga algo y súbelo.",
+    "listo": "Ahora sí. Toca la palanca roja para subir el breaker.",
+    "subir": "Subir el breaker {n}",
+    "arriba": "Breaker {n}, encendido",
+    "e": {
+      "nevera": "Nevera",
+      "licuadora": "Licuadora",
+      "tv": "Televisor",
+      "microondas": "Microondas",
+      "freidora": "Freidora de aire",
+      "plancha": "Plancha",
+      "lavadora": "Lavadora",
+      "secador": "Secador"
+    },
+    "nota": "Usamos potencias típicas a 120 V. En la vida real el breaker puede tardar más en bajarse. El número de circuitos y el calibre de los cables se calculan para cada instalación."
+  },
+  "consumo": {
+    "titulo": "¿Qué gasta más en tu casa?",
+    "bajada": "Mueve las horas de uso. Cada equipo ocupa en la factura el espacio que le corresponde.",
+    "horas": "Horas al día",
+    "siempre": "Conectada las 24 horas",
+    "e": {
+      "aire": "Aire acondicionado",
+      "ducha": "Ducha eléctrica",
+      "nevera": "Nevera",
+      "bombillos": "10 bombillos",
+      "tv": "Televisor y computador"
+    },
+    "cambio": {
+      "aire": "Cambiar a inverter",
+      "nevera": "Cambiar por una eficiente",
+      "bombillos": "Cambiar a LED"
+    },
+    "factura": "Tu consumo",
+    "unidad": "kWh al mes",
+    "mayor": "Lo que más pesa en este consumo: {equipo}. Por ahí conviene empezar.",
+    "bajo": "Con esos cambios gastas {n} kWh menos al mes. Son {p} % menos, con las mismas horas de uso.",
+    "nada": "Mueve los enchufes para armar tu consumo.",
+    "nota": "Calculamos con potencias típicas de cada equipo durante 30 días. En una auditoría medimos los tuyos."
+  },
+  "vaso": {
+    "titulo": "Tu empresa pide energía con espuma",
+    "bajada": "Los motores piden dos energías. La activa es la cerveza: hace el trabajo. La reactiva es la espuma: ocupa espacio en el cable y no mueve nada.",
+    "fp": "Factor de potencia",
+    "pasa": "Por cada 100 kWh útiles, tu red carga {n} kVArh de reactiva. El límite es 50: los {p} que se derraman pueden aparecer como un cobro en tu factura.",
+    "cabe": "Por cada 100 kWh útiles hay {n} kVArh de reactiva. Está dentro del límite y no hay nada que se derrame.",
+    "poner": "Instalar condensadores",
+    "quitar": "Quitar los condensadores",
+    "pedir": "Revisar mi factura",
+    "mensaje": "Hola, quiero revisar si mi empresa paga energía reactiva y si necesita condensadores.",
+    "limite": "Límite",
+    "util": "Energía útil",
+    "espuma": "{n} de reactiva",
+    "dibujo": "Vaso con 100 partes de energía útil y {n} de energía reactiva",
+    "nota": "El factor de potencia debe ser de 0,90 o más, que equivale a 50 % de reactiva sobre la activa. Fuente:"
+  },
+  "visita": {
+    "titulo": "Sube al techo con nosotros",
+    "bajada": "Toca cada punto de la foto. Con lo que miramos ahí se va llenando el informe.",
+    "foto": "Techo azul con paneles solares visto desde arriba, con dos técnicos trabajando",
+    "informe": "Informe de visita",
+    "avance": "{n} de {total} puntos revisados",
+    "listo": "Con esto sabes si tu proyecto es viable y cuánto cuesta.",
+    "otra": "Empezar otra vez",
+    "p": {
+      "techo": {
+        "que": "Estado del techo",
+        "por": "Si la cubierta aguanta el peso y dónde se puede fijar la estructura."
+      },
+      "sol": {
+        "que": "Área y orientación",
+        "por": "Cuántos paneles caben y cómo reciben el sol durante el día."
+      },
+      "sombra": {
+        "que": "Sombras",
+        "por": "Muros, tanques y árboles que tapan el sol a alguna hora."
+      },
+      "acceso": {
+        "que": "Acceso seguro",
+        "por": "Por dónde se sube y cómo se trabaja en altura sin riesgo."
+      },
+      "red": {
+        "que": "Instalación eléctrica",
+        "por": "Por dónde baja el cable y si el tablero y la acometida lo soportan."
+      }
+    },
+    "preparar": "Ten esto a la mano",
+    "prepararT": "Marca lo que ya tienes y lo enviamos en tu mensaje. No necesitas tenerlo todo.",
+    "llevar": {
+      "factura": "Tu última factura de energía",
+      "techo": "Fotos del techo",
+      "tablero": "Una foto del tablero eléctrico",
+      "plan": "Lo que piensas conectar después",
+      "permiso": "El permiso para subir"
+    },
+    "llevarT": {
+      "factura": "Muestra cuánto consumes y a qué tarifa.",
+      "techo": "Desde donde puedas tomarlas sin subirte.",
+      "tablero": "Con la puerta abierta y sin tocar nada por dentro.",
+      "plan": "Un carro eléctrico, un aire o una máquina cambian el cálculo.",
+      "permiso": "En edificios y conjuntos lo da la administración."
+    },
+    "corto": {
+      "factura": "la factura",
+      "techo": "fotos del techo",
+      "tablero": "foto del tablero",
+      "plan": "la lista de equipos que voy a conectar",
+      "permiso": "el permiso para subir"
+    },
+    "hola": "Hola, quiero agendar una visita técnica.",
+    "tengo": "Ya tengo: {lista}.",
+    "pedir": "Agendar la visita"
+  },
+  "termica": {
+    "titulo": "Hay tres fallas en este techo",
+    "bajada": "A simple vista todo se ve bien. Pasa la cámara térmica sobre los paneles y encuéntralas.",
+    "foto": "Dos filas de paneles solares sobre un techo azul en Ibagué",
+    "mover": "Mover la cámara térmica con las flechas",
+    "nota": "La foto es de un proyecto nuestro en Ibagué. El calor y las fallas son una simulación.",
+    "van": "Encontraste {n} de 3",
+    "todas": "Las encontraste todas",
+    "pista": "Mostrar la {n}",
+    "sano": "Así rinde un panel sano",
+    "sanoT": "Cuando encuentres una falla, aquí verás qué le pasa al panel y cómo cambia su curva.",
+    "curva": "Curva IV del panel",
+    "corriente": "Corriente",
+    "voltaje": "Voltaje",
+    "curvaSana": "La línea amarilla es un panel sano: mantiene la corriente casi hasta el final.",
+    "f": {
+      "celda": {
+        "corto": "Punto caliente",
+        "titulo": "Punto caliente",
+        "texto": "Una sola celda dañada, sucia o con sombra se calienta porque frena a las demás. Si nadie la ve, el daño avanza.",
+        "curva": "Aparece un escalón: un tercio del panel entrega menos corriente."
+      },
+      "tercio": {
+        "corto": "Un tercio apagado",
+        "titulo": "Un tercio del panel no trabaja",
+        "texto": "El diodo desvió la corriente de esa franja. El panel sigue encendido, pero perdió la tercera parte.",
+        "curva": "La corriente es normal, pero el voltaje llega solo a dos tercios."
+      },
+      "apagado": {
+        "corto": "Panel desconectado",
+        "titulo": "El panel está desconectado",
+        "texto": "Recibe sol y no entrega energía. Todo ese calor se queda en el panel. Suele ser un conector suelto o quemado.",
+        "curva": "No hay curva: el panel no entrega corriente."
+      }
+    }
+  },
+  "capas": {
+    "titulo": "Abre un panel solar",
+    "bajada": "Arrastra el sol para separar sus capas y toca una para saber qué hace.",
+    "junto": "Armado",
+    "separado": "Separado",
+    "separar": "Separar las capas del panel",
+    "c": {
+      "marco": "Marco de aluminio",
+      "vidrio": "Vidrio templado",
+      "eva": "Encapsulante",
+      "celdas": "Celdas solares",
+      "lamina": "Lámina posterior",
+      "caja": "Caja de conexiones"
+    },
+    "t": {
+      "marco": "Le da rigidez. De aquí se sujeta el panel a la estructura.",
+      "vidrio": "Deja pasar la luz y protege las celdas del granizo y los golpes.",
+      "eva": "Dos láminas transparentes que envuelven las celdas y las aíslan de la humedad.",
+      "celdas": "Aquí la luz se convierte en electricidad. Son de silicio y van conectadas en serie.",
+      "lamina": "Cierra el panel por detrás y lo aísla de la electricidad y el agua.",
+      "caja": "De aquí salen los cables. Adentro están los diodos que protegen el panel cuando le cae sombra."
+    }
+  },
+  "respaldo": {
+    "titulo": "Si se va la luz, ¿qué dejas prendido?",
+    "bajada": "Elige tus equipos y cuántas horas quieres aguantar.",
+    "equipos": "Equipos con respaldo",
+    "horas": "Horas sin luz",
+    "e": {
+      "nevera": "Nevera",
+      "luces": "Bombillos LED",
+      "internet": "Internet",
+      "tv": "Televisor",
+      "portatil": "Computador",
+      "ventilador": "Ventilador",
+      "camaras": "Cámaras",
+      "aire": "Aire acondicionado"
+    },
+    "frase": "Para {h} horas te alcanza con una batería de 5 kWh. | Para {h} horas necesitas {n} baterías de 5 kWh.",
+    "nada": "Elige al menos un equipo.",
+    "pedir": "Cotizar estas baterías",
+    "mensaje": "Hola, quiero cotizar baterías de respaldo para: {lista}. Unas {h} horas sin luz, cerca de {kwh} kWh.",
+    "nota": "Calculamos con el consumo promedio de cada equipo y 20 % de reserva y pérdidas. El inversor también debe soportar el arranque de los motores."
+  },
+  "noche": {
+    "titulo": "De día guarda, de noche alumbra",
+    "bajada": "Es la entrada de Toche, en Tolima, con el sistema autónomo que instalamos. Arrastra para que anochezca.",
+    "dia": "De día",
+    "diaT": "Los paneles del poste cargan la batería.",
+    "noche": "De noche",
+    "nocheT": "La batería prende las lámparas y el portal.",
+    "ver": "Ver proyectos de iluminación",
+    "mover": "Pasar del día a la noche",
+    "fotoDia": "Un técnico instala los paneles en un poste, junto al portal de guadua de Toche",
+    "fotoNoche": "El mismo portal de noche, iluminado de color morado y con las lámparas encendidas"
+  },
+  "arbol": {
+    "titulo": "Un árbol que da carga",
+    "bajada": "Agrégale paneles y mira cuántos celulares puede cargar en un día.",
+    "paneles": "Paneles en el árbol",
+    "frase": "cargas completas de celular en un día de sol",
+    "dibujo": "Árbol solar con {n} paneles",
+    "pedir": "Quiero uno en mi espacio",
+    "mensaje": "Hola, quiero información sobre árboles solares y estaciones de carga para celulares.",
+    "nota": "Es una estimación con paneles de 300 W, 4,5 horas de sol pleno y 18 Wh por carga. Si el árbol también alumbra de noche, una parte de la energía se guarda para la luz.",
+    "fotos": "Árboles solares que ya están en la calle",
+    "alt1": "Árbol solar con flores fucsia y bancas en un parque",
+    "alt2": "Los paneles de un árbol solar vistos desde arriba",
+    "alt3": "Árbol solar en una zona verde, visto desde un dron"
+  },
+  "obras": {
+    "ver": "Ver el proyecto",
+    "instalaciones": {
+      "titulo": "Trabajo que hemos hecho",
+      "transformador": "Conexión de inversores y transformador en la granja solar de Neiva",
+      "tablero": "Tablero de protecciones de un bombeo solar en Ricaurte",
+      "alpina": "Sistema eléctrico y luminarias en la bodega de Alpina, Ibagué",
+      "tomaticos": "Tablero e inversor de la planta de Tomaticos",
+      "equipo": "Nuestro equipo al terminar la instalación en Ricaurte"
+    },
+    "diseno": {
+      "titulo": "Una estructura para cada lugar",
+      "techo": "Fijación de paneles sobre teja metálica",
+      "suelo": "Dos filas en el suelo para el acueducto de Piedras",
+      "rieles": "Los rieles se nivelan antes de poner los paneles",
+      "bases": "Estructura elevada entre los galpones de Don Pollo",
+      "cubierta": "Paneles en la terraza y la cubierta de Gerenciar, Pereira"
+    },
+    "suministros": {
+      "titulo": "Nuestros equipos, ya trabajando",
+      "inversor": "Inversor bajo los paneles de la granja Don Pollo",
+      "inversores": "Inversores de la granja solar de Neiva",
+      "paneles": "Paneles en Oasis Pijao",
+      "bombeo": "Equipos de un bombeo solar en Ricaurte",
+      "luminaria": "Luminaria solar en Venadillo"
+    }
+  }
+}

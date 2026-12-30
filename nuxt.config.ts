@@ -86,8 +86,8 @@ export default defineNuxtConfig({
     baseUrl: 'https://soinsolar.com',
     detectBrowserLanguage: false,
     locales: [
-      { code: 'es', language: 'es-CO', name: 'Español', file: 'es.json' },
-      { code: 'en', language: 'en', name: 'English', file: 'en.json' },
+      { code: 'es', language: 'es-CO', name: 'Español', files: ['es.json', 'servicios.es.json'] },
+      { code: 'en', language: 'en', name: 'English', files: ['en.json', 'servicios.en.json'] },
     ],
   },
   runtimeConfig: { public: { estatico: PAGINAS, origen: PAGINAS ? 'https://easilvab06.github.io' : SITIO }, correo: { host: '', puerto: '587', usuario: '', clave: '', remitente: '', destino: '' } },

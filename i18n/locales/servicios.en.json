@@ -1,0 +1,395 @@
+{
+  "guia": {
+    "sirve": "It's for you if…",
+    "pasos": "How we work",
+    "palabras": "Words you'll see"
+  },
+  "intro": {
+    "energias": {
+      "titulo": "Your roof can pay the power bill",
+      "lineas": [
+        "Every morning the sun reaches your roof and leaves unused.",
+        "With panels, that energy runs your home or your business, and the bill goes down.",
+        "We design the system, install it and guide you through the paperwork."
+      ]
+    },
+    "instalaciones": {
+      "titulo": "What you can't see matters too",
+      "lineas": [
+        "Behind every wall there are cables working all day.",
+        "We install them, inspect them and find faults before you notice them.",
+        "From an industrial substation to the outlet in your kitchen."
+      ]
+    },
+    "eficiencia": {
+      "titulo": "The cheapest energy is the energy you don't use",
+      "lineas": [
+        "Before producing more, it helps to know where the energy you already pay for goes.",
+        "We measure, find the waste and tell you what to change first.",
+        "We stay with you from the diagnosis until the improvement is working."
+      ]
+    },
+    "visitas": {
+      "titulo": "First, we go and look",
+      "lineas": [
+        "No two roofs are the same.",
+        "That is why we visit your property, study the electrical installation and estimate the cost of the project.",
+        "With the report in hand, you decide with confidence."
+      ]
+    },
+    "diseno": {
+      "titulo": "We test before we trust",
+      "lineas": [
+        "We simulate your project before installing the first structure.",
+        "Then we measure: IV curves, thermography, insulation and grounding.",
+        "A fault found in time never becomes a breakdown."
+      ]
+    },
+    "suministros": {
+      "titulo": "Equipment that lasts years in the sun",
+      "lineas": [
+        "A solar system spends its whole life outdoors.",
+        "That is why we choose panels, inverters, batteries and electrical material from recognized brands.",
+        "And we help you pick what you really need."
+      ]
+    },
+    "invenciones": {
+      "titulo": "Solar energy people can touch",
+      "lineas": [
+        "A tree that gives shade, light and a charge for your phone.",
+        "A station in the park that works without the grid.",
+        "If your space needs something that doesn't exist, we design it."
+      ]
+    }
+  },
+  "techo": {
+    "titulo": "How many panels do you need?",
+    "bajada": "Drag the sun to your usage and watch the roof fill up.",
+    "consumo": "Monthly usage",
+    "ayuda": "You'll find it on your bill, in kWh.",
+    "ciudad": "Nearest city",
+    "paneles": "panel | panels",
+    "potencia": "of power",
+    "area": "of roof",
+    "genera": "a month, on average",
+    "casa": "a house",
+    "negocio": "a shop",
+    "empresa": "a company",
+    "dibujo": "Roof of {lugar} with {n} panels",
+    "pedir": "Get a quote for this system",
+    "mensaje": "Hello, I'd like a quote for a solar system. I use {kwh} kWh a month, near {ciudad}. The calculator estimates {n} panels.",
+    "nota": "This is an estimate with {w} W panels and 20% losses. {ciudad} gets {sol} hours of full sun a day on average. The final number depends on your roof and comes from the technical visit. Radiation:"
+  },
+  "dia": {
+    "titulo": "A day on solar energy",
+    "bajada": "Choose a system and move the sun to see where the energy goes at each hour.",
+    "tipos": "Type of system",
+    "red": "Grid-connected",
+    "redT": "The surplus goes to the grid. At night, you use it.",
+    "autonomo": "Off-grid",
+    "autonomoT": "Runs on batteries, where the grid doesn't reach.",
+    "hibrido": "Hybrid",
+    "hibridoT": "Has batteries and is also connected to the grid.",
+    "dPaneles": "Panels",
+    "dCasa": "Your home uses",
+    "dBateria": "To the battery",
+    "dBateriaDa": "From the battery",
+    "dRed": "To the grid",
+    "dRedDa": "From the grid",
+    "no": "None",
+    "sol": "Your panels deliver {kw}.",
+    "sinSol": "There is no sun and the panels are resting.",
+    "carga": "What your home doesn't use charges the battery.",
+    "descarga": "The battery covers the rest.",
+    "llena": "The battery is full, so the panels produce only what your home uses.",
+    "llenaRed": "The battery is full.",
+    "vende": "The surplus goes to the grid.",
+    "compra": "The grid covers the rest.",
+    "hora": "Time of day",
+    "correr": "Play the full day",
+    "pausar": "Pause",
+    "redV": "See grid-connected projects",
+    "autonomoV": "See off-grid projects",
+    "hibridoV": "See hybrid projects",
+    "nota": "This is an example of a clear day, with 4.5 kW of panels and a 12 kWh battery. Your home and your weather change the values."
+  },
+  "pago": {
+    "titulo": "Three ways to pay for it",
+    "pone": "Who buys the system",
+    "pagas": "What you pay",
+    "inicial": "Upfront investment",
+    "compra": {
+      "titulo": "Direct purchase",
+      "pone": "You, with your own capital",
+      "pagas": "The system. The energy it generates is yours",
+      "inicial": "Yes"
+    },
+    "credito": {
+      "titulo": "Credit",
+      "pone": "A bank or fintech finances it",
+      "pagas": "A monthly fee for the agreed term",
+      "inicial": "No"
+    },
+    "ppa": {
+      "titulo": "PPA",
+      "pone": "An investor",
+      "pagas": "Only the energy the system generates",
+      "inicial": "No"
+    }
+  },
+  "tablero": {
+    "titulo": "Why does the breaker trip?",
+    "bajada": "Turn on the appliances in this home. The breaker handles 20 amps and cuts the power if you ask for more.",
+    "modo": "How the installation is built",
+    "uno": "All on one circuit",
+    "varios": "Split load",
+    "normal": "Everything runs through the same cable. Turn on something else and see how much it takes.",
+    "bien": "Each area has its own circuit. You can turn everything on and none goes over 20 amps.",
+    "pasado": "The cable is heating up. The breaker is about to trip.",
+    "cayo": "It tripped: you were asking for {a} amps. The breaker kept the cable from overheating. Turn something off and reset it.",
+    "listo": "Now you can. Tap the red lever to reset the breaker.",
+    "subir": "Reset breaker {n}",
+    "arriba": "Breaker {n}, on",
+    "e": {
+      "nevera": "Fridge",
+      "licuadora": "Blender",
+      "tv": "TV",
+      "microondas": "Microwave",
+      "freidora": "Air fryer",
+      "plancha": "Iron",
+      "lavadora": "Washing machine",
+      "secador": "Hair dryer"
+    },
+    "nota": "We use typical power ratings at 120 V. In real life the breaker may take longer to trip. The number of circuits and the cable gauge are calculated for each installation."
+  },
+  "consumo": {
+    "titulo": "What uses the most at home?",
+    "bajada": "Move the hours of use. Each appliance takes up its share of the bill.",
+    "horas": "Hours a day",
+    "siempre": "Plugged in 24 hours",
+    "e": {
+      "aire": "Air conditioner",
+      "ducha": "Electric shower",
+      "nevera": "Fridge",
+      "bombillos": "10 light bulbs",
+      "tv": "TV and computer"
+    },
+    "cambio": {
+      "aire": "Switch to inverter",
+      "nevera": "Switch to an efficient one",
+      "bombillos": "Switch to LED"
+    },
+    "factura": "Your usage",
+    "unidad": "kWh a month",
+    "mayor": "The biggest share of this usage: {equipo}. That's the place to start.",
+    "bajo": "With those changes you use {n} kWh less a month. That's {p}% less, with the same hours of use.",
+    "nada": "Move the plugs to build your usage.",
+    "nota": "Calculated with typical power ratings over 30 days. In an audit we measure your own appliances."
+  },
+  "vaso": {
+    "titulo": "Your business orders energy with foam",
+    "bajada": "Motors ask for two kinds of energy. Active energy is the beer: it does the work. Reactive energy is the foam: it takes up room in the cable and moves nothing.",
+    "fp": "Power factor",
+    "pasa": "For every 100 useful kWh, your network carries {n} kVArh of reactive energy. The limit is 50: the {p} that spill over can show up as a charge on your bill.",
+    "cabe": "For every 100 useful kWh there are {n} kVArh of reactive energy. It's within the limit and nothing spills over.",
+    "poner": "Install capacitors",
+    "quitar": "Remove the capacitors",
+    "pedir": "Check my bill",
+    "mensaje": "Hello, I'd like to check whether my business pays for reactive energy and needs capacitors.",
+    "limite": "Limit",
+    "util": "Useful energy",
+    "espuma": "{n} reactive",
+    "dibujo": "Glass with 100 parts of useful energy and {n} of reactive energy",
+    "nota": "The power factor must be 0.90 or higher, which equals reactive energy at 50% of active energy. Source:"
+  },
+  "visita": {
+    "titulo": "Come up to the roof with us",
+    "bajada": "Tap each point on the photo. What we check there fills in the report.",
+    "foto": "Blue roof with solar panels seen from above, with two technicians at work",
+    "informe": "Visit report",
+    "avance": "{n} of {total} points checked",
+    "listo": "With this you know whether your project is viable and what it costs.",
+    "otra": "Start again",
+    "p": {
+      "techo": {
+        "que": "Roof condition",
+        "por": "Whether it can bear the weight and where the structure can be fixed."
+      },
+      "sol": {
+        "que": "Area and orientation",
+        "por": "How many panels fit and how they get the sun during the day."
+      },
+      "sombra": {
+        "que": "Shade",
+        "por": "Walls, tanks and trees that block the sun at some hour."
+      },
+      "acceso": {
+        "que": "Safe access",
+        "por": "How to get up and work at height without risk."
+      },
+      "red": {
+        "que": "Electrical installation",
+        "por": "Where the cable comes down and whether the panelboard and service line can take it."
+      }
+    },
+    "preparar": "Have this at hand",
+    "prepararT": "Tick what you already have and we'll add it to your message. You don't need all of it.",
+    "llevar": {
+      "factura": "Your latest energy bill",
+      "techo": "Photos of the roof",
+      "tablero": "A photo of the electrical panel",
+      "plan": "What you plan to connect later",
+      "permiso": "Permission to go up"
+    },
+    "llevarT": {
+      "factura": "It shows how much you use and at what rate.",
+      "techo": "From wherever you can take them without climbing.",
+      "tablero": "With the door open and without touching anything inside.",
+      "plan": "An electric car, an air conditioner or a machine changes the numbers.",
+      "permiso": "In buildings and complexes, the management gives it."
+    },
+    "corto": {
+      "factura": "the bill",
+      "techo": "photos of the roof",
+      "tablero": "a photo of the electrical panel",
+      "plan": "the list of things I'll connect",
+      "permiso": "permission to go up"
+    },
+    "hola": "Hello, I'd like to schedule a technical visit.",
+    "tengo": "I already have: {lista}.",
+    "pedir": "Schedule the visit"
+  },
+  "termica": {
+    "titulo": "There are three faults on this roof",
+    "bajada": "At first glance everything looks fine. Move the thermal camera over the panels and find them.",
+    "foto": "Two rows of solar panels on a blue roof in Ibagué",
+    "mover": "Move the thermal camera with the arrow keys",
+    "nota": "The photo is from one of our projects in Ibagué. The heat and the faults are a simulation.",
+    "van": "You found {n} of 3",
+    "todas": "You found them all",
+    "pista": "Show number {n}",
+    "sano": "This is how a healthy panel performs",
+    "sanoT": "When you find a fault, you'll see here what happens to the panel and how its curve changes.",
+    "curva": "IV curve of the panel",
+    "corriente": "Current",
+    "voltaje": "Voltage",
+    "curvaSana": "The yellow line is a healthy panel: it holds its current almost to the end.",
+    "f": {
+      "celda": {
+        "corto": "Hot spot",
+        "titulo": "Hot spot",
+        "texto": "A single damaged, dirty or shaded cell heats up because it holds back the others. If nobody sees it, the damage spreads.",
+        "curva": "A step appears: one third of the panel delivers less current."
+      },
+      "tercio": {
+        "corto": "One third off",
+        "titulo": "One third of the panel isn't working",
+        "texto": "The diode diverted the current from that strip. The panel is still on, but it lost a third of its power.",
+        "curva": "The current is normal, but the voltage only reaches two thirds."
+      },
+      "apagado": {
+        "corto": "Panel disconnected",
+        "titulo": "The panel is disconnected",
+        "texto": "It gets sun and delivers no energy. All that heat stays in the panel. It's usually a loose or burnt connector.",
+        "curva": "There is no curve: the panel delivers no current."
+      }
+    }
+  },
+  "capas": {
+    "titulo": "Open up a solar panel",
+    "bajada": "Drag the sun to separate its layers and tap one to see what it does.",
+    "junto": "Together",
+    "separado": "Apart",
+    "separar": "Separate the panel layers",
+    "c": {
+      "marco": "Aluminum frame",
+      "vidrio": "Tempered glass",
+      "eva": "Encapsulant",
+      "celdas": "Solar cells",
+      "lamina": "Backsheet",
+      "caja": "Junction box"
+    },
+    "t": {
+      "marco": "It makes the panel rigid. This is where it attaches to the structure.",
+      "vidrio": "It lets light through and protects the cells from hail and impacts.",
+      "eva": "Two transparent sheets that wrap the cells and keep moisture out.",
+      "celdas": "Here light becomes electricity. They are made of silicon and connected in series.",
+      "lamina": "It seals the back of the panel and insulates it from electricity and water.",
+      "caja": "The cables come out of here. Inside are the diodes that protect the panel when shade falls on it."
+    }
+  },
+  "respaldo": {
+    "titulo": "If the power goes out, what stays on?",
+    "bajada": "Choose your appliances and how many hours you want to last.",
+    "equipos": "Appliances with backup",
+    "horas": "Hours without power",
+    "e": {
+      "nevera": "Fridge",
+      "luces": "LED bulbs",
+      "internet": "Internet",
+      "tv": "TV",
+      "portatil": "Computer",
+      "ventilador": "Fan",
+      "camaras": "Cameras",
+      "aire": "Air conditioner"
+    },
+    "frase": "For {h} hours, one 5 kWh battery is enough. | For {h} hours you need {n} batteries of 5 kWh.",
+    "nada": "Choose at least one appliance.",
+    "pedir": "Get a quote for these batteries",
+    "mensaje": "Hello, I'd like a quote for backup batteries for: {lista}. About {h} hours without power, close to {kwh} kWh.",
+    "nota": "Calculated with the average use of each appliance and 20% for reserve and losses. The inverter must also handle the start-up of motors."
+  },
+  "noche": {
+    "titulo": "Stores by day, lights by night",
+    "bajada": "This is the entrance to Toche, in Tolima, with the off-grid system we installed. Drag to make night fall.",
+    "dia": "By day",
+    "diaT": "The panels on the pole charge the battery.",
+    "noche": "By night",
+    "nocheT": "The battery powers the lamps and the gateway.",
+    "ver": "See lighting projects",
+    "mover": "Go from day to night",
+    "fotoDia": "A technician installs the panels on a pole, next to Toche's bamboo gateway",
+    "fotoNoche": "The same gateway at night, lit in purple with the lamps on"
+  },
+  "arbol": {
+    "titulo": "A tree that gives you a charge",
+    "bajada": "Add panels and see how many phones it can charge in a day.",
+    "paneles": "Panels on the tree",
+    "frase": "full phone charges on a sunny day",
+    "dibujo": "Solar tree with {n} panels",
+    "pedir": "I want one in my space",
+    "mensaje": "Hello, I'd like information about solar trees and phone charging stations.",
+    "nota": "This is an estimate with 300 W panels, 4.5 hours of full sun and 18 Wh per charge. If the tree also gives light at night, part of the energy is stored for that.",
+    "fotos": "Solar trees already on the street",
+    "alt1": "Solar tree with fuchsia flowers and benches in a park",
+    "alt2": "The panels of a solar tree seen from above",
+    "alt3": "Solar tree in a green area, seen from a drone"
+  },
+  "obras": {
+    "ver": "See the project",
+    "instalaciones": {
+      "titulo": "Work we have done",
+      "transformador": "Connecting inverters and transformer at the Neiva solar farm",
+      "tablero": "Protection panel for solar pumping in Ricaurte",
+      "alpina": "Electrical system and lighting at the Alpina warehouse, Ibagué",
+      "tomaticos": "Electrical panel and inverter at the Tomaticos plant",
+      "equipo": "Our team after finishing the installation in Ricaurte"
+    },
+    "diseno": {
+      "titulo": "A structure for each place",
+      "techo": "Fixing panels on a metal roof",
+      "suelo": "Two ground-mounted rows for the Piedras aqueduct",
+      "rieles": "The rails are leveled before the panels go on",
+      "bases": "Raised structure between the sheds at Don Pollo",
+      "cubierta": "Panels on the terrace and roof at Gerenciar, Pereira"
+    },
+    "suministros": {
+      "titulo": "Our equipment, already at work",
+      "inversor": "Inverter under the panels at the Don Pollo farm",
+      "inversores": "Inverters at the Neiva solar farm",
+      "paneles": "Panels at Oasis Pijao",
+      "bombeo": "Solar pumping equipment in Ricaurte",
+      "luminaria": "Solar streetlight in Venadillo"
+    }
+  }
+}

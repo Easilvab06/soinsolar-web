@@ -80,6 +80,8 @@ En inglés: `content/en/noticias/`, con `url: /en/blog/...`.
 | Misión, visión y valores | `content/es/nosotros.yml` y `content/en/nosotros.yml` |
 | Equipo | `content/es/equipo.yml` |
 | Fotos y paneles de movilidad eléctrica | `app/components/movilidad/`; los textos, en `movilidad` dentro de `i18n/locales/` |
+| Paneles interactivos de los demás servicios | `app/components/servicios/`; qué panel va en cada página, en `app/utils/panelesServicio.ts`; los textos, en `i18n/locales/servicios.es.json` y `servicios.en.json` |
+| Guía de cada servicio (qué es, cuándo sirve, pasos y palabras) | `guia`, al inicio de cada archivo de `content/es/servicios` y `content/en/servicios` |
 | Clientes | `content/clientes.yml` |
 | Teléfonos por zona y WhatsApp | `app/utils/contacto.ts` |
 | Proyectos destacados de la portada | `app/components/ProyectosEscala.vue` |

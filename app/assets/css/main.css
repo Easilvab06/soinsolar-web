@@ -43,6 +43,7 @@
   html.completa .diferida { content-visibility: visible; } /* antes de saltar a un ancla, para llegar al punto exacto */
   .diferida { content-visibility: auto; contain-intrinsic-size: auto 60rem; }
   .titulo { font-size: clamp(2.2rem, 1.2rem + 3.4vw, 4.2rem); letter-spacing: -0.04em; line-height: 1.02; }
+  .titulo-panel { font-size: clamp(2.1rem, 1.2rem + 3vw, 3.75rem); letter-spacing: -0.05em; }
   .boton {
     display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: 0.7rem 1.5rem;
     border-radius: 99px; font-weight: 600; line-height: 1.2; background: var(--color-sol); color: var(--color-noche);
@@ -105,4 +106,8 @@
   .cable::-moz-range-track { height: 0.5rem; background: var(--hilo); border-radius: 99px; }
   .cable::-webkit-slider-thumb { appearance: none; width: 4rem; height: 2.75rem; background: var(--enchufe) center / contain no-repeat; }
   .cable::-moz-range-thumb { width: 4rem; height: 2.75rem; border: 0; border-radius: 0; background: var(--enchufe) center / contain no-repeat; }
+  /* En los servicios solares lo que se arrastra es el sol. */
+  .cable.solar { --enchufe: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 44'%3E%3Cg stroke='%231f2b4e' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M32 3v5M32 36v5M13 22h5M46 22h5M18.6 8.6l3.5 3.5M41.9 31.9l3.5 3.5M45.4 8.6l-3.5 3.5M22.1 31.9l-3.5 3.5'/%3E%3C/g%3E%3Ccircle cx='32' cy='22' r='11' fill='%23ffd84a' stroke='%231f2b4e' stroke-width='3'/%3E%3C/svg%3E"); }
+  .sobre-oscuro .cable.solar { --enchufe: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 44'%3E%3Cg stroke='%23ffd84a' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M32 2v5M32 37v5M12 22h5M47 22h5M17.9 7.9l3.5 3.5M42.6 32.6l3.5 3.5M46.1 7.9l-3.5 3.5M21.4 32.6l-3.5 3.5'/%3E%3C/g%3E%3Ccircle cx='32' cy='22' r='12' fill='%23ffd84a' stroke='%23151e39' stroke-width='2'/%3E%3C/svg%3E"); }
+  .cable.oscuro { --hilo: linear-gradient(90deg, var(--color-noche) calc(var(--p) * (100% - 4rem) + 1rem), rgb(31 43 78 / 0.3) 0); }
 }
