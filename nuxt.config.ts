@@ -1,4 +1,6 @@
-import { globSync, readFileSync } from 'node:fs'
+import { copyFileSync, existsSync, globSync, mkdirSync, readdirSync, readFileSync, rmSync } from 'node:fs'
+import { basename, join } from 'node:path'
+import { CARPETA, guardada } from './scripts/cache-fotos.ts'
 
 /** Toda dirección que existe en el contenido se publica como página estática. */
 const rutasContenido = globSync('content/{es,en}/{proyectos,noticias,servicios,paginas}/*.md')
@@ -41,6 +43,30 @@ const conBase = (r: { fileName?: string; contents?: string }) => {
   if (r.fileName?.endsWith('.html') && r.contents) r.contents = r.contents.replace(/(<a\s[^>]*?href=")\/(?!\/|soinsolar-web(?:[/"?#]))/g, `$1${BASE}`)
 }
 
+/** Guarda cada foto nueva y, al terminar, borra las que ya no se usan. */
+const usadas = new Set<string>()
+const guardarFoto = (r: { route: string; fileName?: string; error?: unknown; skip?: boolean }) => {
+  if (r.error || r.skip || !r.fileName || !r.route.includes('/_ipx/')) return
+  const archivo = guardada(r.route)
+  if (!archivo) return
+  usadas.add(basename(archivo))
+  if (existsSync(archivo)) return
+  mkdirSync(CARPETA, { recursive: true })
+  copyFileSync(join('dist/public', r.fileName), archivo)
+}
+const limpiarFotos = () => { if (existsSync(CARPETA)) for (const f of readdirSync(CARPETA)) if (!usadas.has(f)) rmSync(join(CARPETA, f)) }
+
+/** Nuxt todavía usa css.devSourcemap, que Vite dejó obsoleta: la pasa a dev.sourcemap.css. Sobra cuando Nuxt se actualice. */
+const sourcemapCss = {
+  name: 'soinsolar:sourcemap-css',
+  config(config: { css?: { devSourcemap?: boolean } }) {
+    const css = config.css?.devSourcemap
+    if (css === undefined) return
+    delete config.css!.devSourcemap
+    return { dev: { sourcemap: { css } } }
+  },
+}
+
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-01',
   // Las páginas enlazadas se precargan al acercarse al enlace, no al verlo: así no compiten con la foto principal.
@@ -72,7 +98,8 @@ export default defineNuxtConfig({
     '/media/**': { headers: { 'cache-control': 'public, max-age=2592000' } },
     '/_ipx/**': { headers: { 'cache-control': 'public, max-age=2592000' } },
   },
-  nitro: { ...(PAGINAS && { preset: 'github_pages', output: { dir: 'dist', publicDir: 'dist/public' }, hooks: { 'prerender:generate': conBase } }), compressPublicAssets: !PAGINAS, prerender: { routes: [...new Set([...fijas, ...categorias, ...rutasContenido, '/sitemap.xml'])], crawlLinks: false } },
+  nitro: { ...(PAGINAS && { preset: 'github_pages', output: { dir: 'dist', publicDir: 'dist/public' }, handlers: [{ middleware: true, handler: '~~/scripts/entregar-fotos.ts' }], hooks: { 'prerender:generate': conBase, 'prerender:route': guardarFoto, 'prerender:done': limpiarFotos } }), compressPublicAssets: !PAGINAS, prerender: { routes: [...new Set([...fijas, ...categorias, ...rutasContenido, '/sitemap.xml'])], crawlLinks: false, concurrency: 8 } },
   ...(PAGINAS && { icon: { provider: 'iconify' as const } }), // sin servidor propio que entregue los iconos
+  vite: { plugins: [sourcemapCss] },
   telemetry: false,
 })

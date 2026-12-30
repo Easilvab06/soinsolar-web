@@ -21,6 +21,12 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      # Las fotos ya procesadas se reutilizan: solo se preparan las nuevas o las que cambiaron.
+      - uses: actions/cache@v4
+        with:
+          path: .cache-fotos
+          key: fotos-${{ hashFiles('package-lock.json') }}-${{ github.run_id }}
+          restore-keys: fotos-${{ hashFiles('package-lock.json') }}-
       - run: npm run paginas
       - run: npm run paginas:revisar
       - uses: actions/upload-pages-artifact@v3
