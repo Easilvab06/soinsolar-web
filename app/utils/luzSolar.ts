@@ -1,4 +1,4 @@
-// Reilumina la foto de la granja según la hora: cielo, luz sobre el terreno y paneles encendidos.
+// Reilumina la foto de portada según la hora: cielo, luz sobre el terreno y paneles encendidos.
 // Dibuja solo cuando algo cambia; no hay bucle de animación permanente.
 
 const VERT = 'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'
@@ -51,43 +51,44 @@ void main(){
 
   // Los paneles se encienden según la potencia
   vec4 m = texture2D(uMask, uv);
-  c = mix(c, c*.7 + vec3(.95,.58,.02) * (.30 + lum*5.) * uPot, m.r * .92);
-  c += vec3(.95,.55,.05) * m.g * uPot * uPot * .22;
+  // Con brillo suave: son grandes y deben seguir viéndose sus celdas.
+  c = mix(c, c*1.15 + vec3(.95,.58,.02) * (.004 + lum*.3) * uPot, m.r);
+  c += vec3(.95,.55,.05) * m.g * (1. - m.r) * uPot * uPot * .06;
 
   c = pow(clamp(c, 0., 1.), vec3(1./2.2));
   // Bruma del horizonte: une el terreno lejano con el cielo
-  float lejos = 1. - smoothstep(0., .17, uv.y);
+  float lejos = 1. - smoothstep(0., .17, q.y);
   c = mix(c, bajo, lejos*lejos*.82);
   float enFoto = smoothstep(0., .035, q.y);
   vec3 col = mix(cielo, c, enFoto);
   gl_FragColor = vec4(col + (azar(p) - .5) / 128., 1.);
 }`
 
-// Grupos de paneles visibles en la foto original (1440 × 1080 px).
+// Filas de paneles visibles en la foto (medidas sobre 1260 × 709 px).
 const PANELES = [
-  [[760, 469], [788, 459], [1294, 770], [1264, 799]],
-  [[339, 262], [359, 258], [413, 317], [391, 325]],
-  [[407, 335], [431, 332], [463, 371], [438, 379]],
-  [[519, 249], [537, 246], [683, 349], [660, 355]],
+  [[564, 243], [590, 237], [1008, 508], [985, 522]],
+  [[338, 38], [355, 35], [492, 132], [475, 140]],
+  [[170, 52], [190, 48], [242, 105], [222, 112]],
+  [[237, 122], [257, 118], [295, 155], [270, 163]],
 ] as const
 
 function mascara() {
   const cv = document.createElement('canvas')
   // A un cuarto del tamaño: la máscara es difusa y así cuesta 16 veces menos.
-  cv.width = 360; cv.height = 270
+  cv.width = 360; cv.height = 203
   const x = cv.getContext('2d')!
-  x.fillStyle = '#000'; x.fillRect(0, 0, 360, 270)
-  x.scale(.25, .25)
+  x.fillStyle = '#000'; x.fillRect(0, 0, 360, 203)
+  x.scale(360 / 1260, 203 / 709)
   x.globalCompositeOperation = 'lighter'
   const trazar = () => PANELES.forEach((g) => { x.beginPath(); g.forEach(([a, b], i) => (i ? x.lineTo(a, b) : x.moveTo(a, b))); x.closePath(); x.fill() })
   x.fillStyle = '#f00'; trazar()
   // Resplandor alrededor, en el canal verde. Con sombra porque Safari no tiene ctx.filter.
-  x.shadowColor = '#0f0'; x.shadowBlur = 11.5; x.shadowOffsetX = 750 // las sombras ignoran la escala
+  x.shadowColor = '#0f0'; x.shadowBlur = 11.5; x.shadowOffsetX = 3000 * 360 / 1260 // las sombras ignoran la escala
   x.translate(-3000, 0); x.fillStyle = '#0f0'; trazar()
   return cv
 }
 
-export interface Escena { cielo: number; foto: { y: number; alto: number }; ancho: number; alto: number; posX: number; sol: { x: number; y: number }; altura: number; potencia: number }
+export interface Escena { cielo: number; foto: { y: number; alto: number }; ancho: number; alto: number; posX: number; posY: number; sol: { x: number; y: number }; altura: number; potencia: number }
 
 /** Cede el hilo principal para que la página siga respondiendo mientras se prepara el efecto. */
 const ceder = () => new Promise<void>((listo) => { setTimeout(listo, 0) })
@@ -131,16 +132,16 @@ export async function crearLuz(canvas: HTMLCanvasElement, img: HTMLImageElement)
 
   return {
     dibujar(e: Escena) {
-      const dpr = Math.min(devicePixelRatio || 1, 1.5)
+      const dpr = Math.min(devicePixelRatio || 1, 2)
       const w = Math.round(e.ancho * dpr); const h = Math.round(e.alto * dpr)
       if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; gl.viewport(0, 0, w, h) }
-      // Mismo encuadre que object-fit: cover; object-position: posX 0
+      // Mismo encuadre que object-fit: cover; object-position: posX posY
       const caja = e.ancho / e.foto.alto
       const du = Math.min(1, caja / razon); const dv = Math.min(1, razon / caja)
       gl.uniform2f(L.res, w, h)
       gl.uniform2f(L.sol, e.sol.x * dpr, e.sol.y * dpr)
       gl.uniform4f(L.foto, 0, e.foto.y * dpr, w, e.foto.alto * dpr)
-      gl.uniform4f(L.uv, (1 - du) * e.posX, 0, du, dv)
+      gl.uniform4f(L.uv, (1 - du) * e.posX, (1 - dv) * e.posY, du, dv)
       gl.uniform1f(L.hor, e.cielo * dpr); gl.uniform1f(L.alt, e.altura); gl.uniform1f(L.pot, e.potencia)
       gl.drawArrays(gl.TRIANGLES, 0, 3)
     },
