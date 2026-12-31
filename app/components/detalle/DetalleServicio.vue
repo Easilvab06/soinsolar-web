@@ -46,6 +46,7 @@ useDatos({ '@type': 'Service', name: doc.titulo, description: doc.seo_descripcio
       <component :is="c" v-for="([c, p], i) in paneles" :key="i" v-bind="p" />
       <div v-if="hijos.length" class="marco cuerpo"><SubServicios :titulo="t('servicios.incluye')" :servicios="hijos" /></div>
     </template>
+    <LazyPlataformaSigogy v-if="conRobot" />
   </article>
 </template>
 
