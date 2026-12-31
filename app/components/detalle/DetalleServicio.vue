@@ -16,7 +16,7 @@ const conRobot = ['mantenimiento', 'maintenance'].includes(doc.slug)
 // Movilidad eléctrica tiene sus propios paneles interactivos.
 const conCargadores = ['movilidad-electrica', 'electric-mobility'].includes(doc.slug)
 const paneles = PANELES_SERVICIO[idioma.value === 'es' ? doc.slug : doc.traduccion] ?? []
-const principal = !doc.padre && paneles.length > 0
+const principal = !doc.padre && !conRobot && paneles.length > 0
 useDatos({ '@type': 'Service', name: doc.titulo, description: doc.seo_descripcion ?? doc.resumen, url: SITIO + doc.url, image: doc.imagen ? SITIO + doc.imagen : undefined, areaServed: { '@type': 'Country', name: 'Colombia' }, provider: { '@id': `${SITIO}/#organizacion` } })
 </script>
 

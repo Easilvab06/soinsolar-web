@@ -2,7 +2,7 @@
 const { t, locale } = useI18n()
 const INICIO = 7
 const REPOSO = 10.5
-const FOTO = '/media/proyectos/don-pollo/portada-galpones.webp'
+const FOTO = '/media/proyectos/don-pollo/dji-20260724134429-0053-v.jpg'
 
 const hora = ref(INICIO) // la que se ve
 const tocado = ref(false)
@@ -24,17 +24,16 @@ const horaTexto = computed(() => (locale.value === 'en' ? textoHora(hora.value).
 let luz: Awaited<ReturnType<typeof crearLuz>> = null
 let desmontado = false
 let cuadro = 0
-let medidas: { ancho: number; alto: number; arco: { x: number; y: number; w: number; h: number }; foto: { y: number; alto: number }; posX: number; posY: number } | null = null
+let medidas: { ancho: number; alto: number; arco: { x: number; y: number; w: number; h: number }; foto: { y: number; alto: number }; posX: number } | null = null
 
 function medir() {
   const s = seccion.value; const a = arco.value; const img = s?.querySelector<HTMLImageElement>('.foto')
   if (!s || !a || !img) return
-  const [posX = 50, posY = 50] = getComputedStyle(img).objectPosition.split(' ').map(Number.parseFloat)
   medidas = {
     ancho: s.clientWidth, alto: s.clientHeight,
     arco: { x: a.offsetLeft, y: a.offsetTop, w: a.offsetWidth, h: a.offsetHeight },
     foto: { y: img.offsetTop, alto: img.offsetHeight },
-    posX: posX / 100, posY: posY / 100,
+    posX: Number.parseFloat(getComputedStyle(img).objectPosition) / 100,
   }
 }
 function pintar() {
@@ -110,7 +109,7 @@ onBeforeUnmount(() => { desmontado = true; cancelAnimationFrame(cuadro); cancelA
 
 <template>
   <section ref="seccion" class="portada sobre-oscuro" aria-labelledby="titular">
-    <NuxtPicture format="avif" legacy-format="webp" :src="FOTO" :alt="t('portada.fotoAlt')" width="3840" height="2160" sizes="xs:800px sm:1024px lg:1920px" quality="65" :preload="{ fetchPriority: 'high' }" loading="eager" :img-attrs="{ class: ['foto', { apagada: !conLuz }], fetchpriority: 'high' }" />
+    <NuxtPicture format="avif" legacy-format="webp" :src="FOTO" :alt="t('portada.fotoAlt')" width="1440" height="1080" sizes="xs:570px sm:1024px lg:1440px" quality="50" :preload="{ fetchPriority: 'high' }" loading="eager" :img-attrs="{ class: ['foto', { apagada: !conLuz }], fetchpriority: 'high' }" />
     <canvas ref="lienzo" class="lienzo" :class="{ lista: conLuz }" aria-hidden="true" />
 
     <div class="titular">
@@ -162,7 +161,7 @@ picture { display: contents; }
 }
 :deep(.foto) {
   position: absolute; z-index: -2; left: 0; top: calc(var(--cielo) - 1rem); width: 100%; height: calc(100% - var(--cielo) + 1rem);
-  max-width: none; object-fit: cover; object-position: 50% 45%;
+  max-width: none; object-fit: cover; object-position: 50% 0;
 }
 :deep(.foto.apagada) { filter: brightness(0.6) sepia(0.2); mask-image: linear-gradient(transparent, #000 5rem); }
 .lienzo { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.4s; pointer-events: none; }
@@ -208,11 +207,11 @@ h1 span { display: block; }
 
 @media (max-width: 63.99rem) {
   /* En pantallas angostas el titular no cabe dentro del arco: va encima. */
-  .portada { --cielo: 40rem; height: calc(var(--cielo) + 31rem); }
+  .portada { --cielo: 40rem; height: calc(var(--cielo) + 27rem); }
   .titular { bottom: auto; top: 6rem; width: 100%; padding-inline: 1.25rem; max-width: 36rem; }
   .titular p { max-width: 22rem; }
   .arco { left: 11%; right: 11%; top: 28.5rem; height: 11.5rem; }
-  :deep(.foto) { object-position: 69% 45%; }
+  :deep(.foto) { object-position: 66% 0; }
   .sol { width: 4.5rem; height: 4.5rem; margin: -2.25rem; }
   .sol strong { font-size: 1.2rem; }
   .pista { right: auto; bottom: calc(100% + 0.9rem); }

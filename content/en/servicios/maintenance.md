@@ -28,11 +28,17 @@ guia:
       significa: "The kind done before something fails."
     - palabra: "Monitoring"
       significa: "Following your system's data to know if output is normal."
+    - palabra: "Thermography"
+      significa: "A photo that shows heat. It reveals faults you can't see with the naked eye."
 ---
 
 ## Preventive maintenance
 
 We inspect, adjust and clean your equipment to prevent failures and extend its life.
+
+## Thermography
+
+We check your panels with a thermal camera to detect hot spots and hidden faults.
 
 ## Continuous monitoring
 

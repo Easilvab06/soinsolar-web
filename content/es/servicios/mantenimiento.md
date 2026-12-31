@@ -28,11 +28,17 @@ guia:
       significa: "El que se hace antes de que algo falle."
     - palabra: "Monitoreo"
       significa: "Seguir los datos de tu sistema para saber si produce lo normal."
+    - palabra: "Termografía"
+      significa: "Una foto que muestra el calor. Sirve para ver fallas que a simple vista no se notan."
 ---
 
 ## Mantenimiento preventivo
 
 Inspeccionamos, ajustamos y limpiamos tus equipos para evitar fallas y alargar su vida útil.
+
+## Termografía
+
+Revisamos tus paneles con cámara térmica para detectar puntos calientes y fallas ocultas.
 
 ## Monitoreo continuo
 

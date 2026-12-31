@@ -27,6 +27,8 @@ export const PANELES_SERVICIO: Record<string, Panel[]> = {
   'diseno-interventoria-e-ingenieria': [[Intro, { clave: 'diseno' }], [Termica], [Obras, { clave: 'diseno' }]],
   'suministros-de-equipos': [[Intro, { clave: 'suministros' }], [Capas], [Respaldo], [Obras, { clave: 'suministros' }]],
   'invenciones-renovables': [[Intro, { clave: 'invenciones' }], [Noche], [Arbol]],
+  // Mantenimiento presenta primero el robot de limpieza y después la cámara térmica.
+  mantenimiento: [[Termica]],
   // Páginas internas: primero su texto y después el panel que lo explica.
   solar: [[Techo]], 'disenos-energias-renovables': [[Techo]], inversores: [[Dia]],
   internas: [[Tablero]], 'instalaciones-electrica-mantenimiento': [[Tablero]],
